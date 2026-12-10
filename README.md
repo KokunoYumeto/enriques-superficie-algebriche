@@ -68,7 +68,7 @@ in this work and object to its publication here, please open a GitHub issue and 
 
 [Sponsor this work](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN_corrected.pdf

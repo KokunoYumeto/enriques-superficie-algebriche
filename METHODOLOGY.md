@@ -15,9 +15,10 @@ there.
 ## 2. Transcription
 
 - Model: OpenAI gpt-6-astra (Responses API, Flex tier, reasoning effort max), 6 November 2026.
-- Pilot on pp. 100–107 against a cheaper model (gpt-6.1-sol): the two agreed on 3,298 of 3,299 words. A line-by-line
-  check of p. 107 against the scan found no error in gpt-6-astra's text; gpt-6.1-sol misread two places that
-  gpt-6-astra had right. gpt-6-astra was used for the whole book.
+- Pilot on pp. 100–107 against a cheaper model, gpt-6.1-sol; both pilot runs were at reasoning effort max (6 November
+  2026). The two agreed on 3,298 of 3,299 words. A line-by-line check of p. 107 against the scan found no error in
+  gpt-6-astra's text; gpt-6.1-sol misread two places that gpt-6-astra had right. gpt-6-astra was used for the whole
+  book.
 - Each page was sent whole and as three enlarged overlapping strips, so that small type stays readable after the API
   scales the image down. The model marked readings it was unsure of (`% ?? uncertain: ...`) and apparent misprints of
   the print (`[sic]`).

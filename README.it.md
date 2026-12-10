@@ -62,17 +62,19 @@ Nessuna persona ha riletto l'edizione. Restano certamente degli errori: segnalat
 ## Diritti
 
 L'opera originale è di pubblico dominio nell'Unione europea: Federigo Enriques è morto nel 1946 e Guido Castelnuovo,
-autore della prefazione, nel 1952. Altrove la situazione può essere diversa. Nella misura in cui deteniamo diritti
-sulla trascrizione, sulla traduzione, sulle correzioni e sulla composizione tipografica prodotte da IA, tali diritti
-sono dedicati al pubblico dominio con CC0 1.0. Questa edizione è pubblicata a fini educativi e senza scopo di lucro, e
-non rivendichiamo diritti che non deteniamo. Se detenete diritti su quest'opera e vi opponete alla sua pubblicazione
-qui, aprite una issue su GitHub e la rimuoveremo.
+autore della prefazione, nel 1952. Negli Stati Uniti resta protetta fino alla fine del 2044 (è stata pubblicata nel
+1949). La trascrizione, la traduzione, le correzioni e la composizione tipografica di questa edizione sono state
+prodotte da IA. Non hanno un autore umano e, a nostro avviso, non sono protette dal diritto d'autore; se un nostro
+diritto esiste comunque, è dedicato al pubblico dominio con CC0 1.0. Dove l'opera originale è ancora protetta, nulla
+di quanto è qui pubblicato ne autorizza o ne concede in licenza la riproduzione, la traduzione o altri usi. Questa
+edizione è pubblicata a fini educativi e senza scopo di lucro, e non rivendichiamo diritti che non deteniamo. Se
+detenete diritti su quest'opera e vi opponete alla sua pubblicazione qui, aprite una issue su GitHub e la rimuoveremo.
 
 ---
 
 [Sostieni questo lavoro](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN_corrected.pdf

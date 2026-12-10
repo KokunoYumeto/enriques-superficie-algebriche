@@ -28,7 +28,7 @@ there.
 ChatGPT (Pro mode) typeset the transcription as one LaTeX book (pdfLaTeX, 374 pages): the original page numbers in the
 margin, the author's footnotes, the INDICE linked to the pages, and numbered margin notes for doubtful readings
 ("Dubbio", 119) and apparent misprints kept as printed ("Stampa", 201). Every doubtful reading was checked against the
-scan. Claude (Anthropic) made further corrections and checks. The ledger `corrections.csv` records each change with its
+scan. Claude Opus 5.5 (Anthropic) at effort max made further corrections and checks. The ledger `corrections.csv` records each change with its
 reason (995 rows in the first version).
 
 ## 4. The audits
@@ -59,7 +59,7 @@ Across the six audits, the transcription findings were: 35 transcription errors,
 ChatGPT (Pro mode) turned the audits into one commentary in two parts: Part 1 (Introduzione to Capitolo VI) from the
 first four audits, Part 2 (Capitoli VII–XI) together with the audit of Capitoli X–XI. Each part was written with the
 text and the scans at hand, to settle the points where audits disagreed and to quote Enriques exactly. Claude Opus 5.5
-then rewrote the 112 sentences of Part 1 that spoke of how the commentary was made ("the supplied audits") so that they
+at effort max (Message Batches API) then rewrote the 112 sentences of Part 1 that spoke of how the commentary was made ("the supplied audits") so that they
 speak to the reader of the book; a script checked that no other line changed and that every formula and reference was
 kept ($1.36). The commentary has 317 pages and is published separately:
 [enriques-superficie-algebriche-commentary](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary).
@@ -102,13 +102,13 @@ All three steps used Claude Opus 5.5 through Anthropic's Message Batches API (re
 
 | step | model | cost |
 |---|---|---|
-| transcription | OpenAI gpt-6-astra (Flex) | $75.06 |
+| transcription | OpenAI gpt-6-astra at reasoning effort max (Flex) | $75.06 |
 | reader edition, audits, commentary | ChatGPT Pro (subscription) | — |
-| commentary wording (Part 1) | Claude Opus 5.5 (batch) | $1.36 |
-| Italian as printed and corrected | Claude Opus 5.5 (batch) | $18.27 |
-| English translation | Claude Opus 5.5 (batch) | $32.33 |
-| independent check of the English | OpenAI gpt-6-astra (Flex) | $10.97 |
-| final English (review and corrections) | Claude Opus 5.5 (batch) | $8.55 |
+| commentary wording (Part 1) | Claude Opus 5.5 at effort max (batch) | $1.36 |
+| Italian as printed and corrected | Claude Opus 5.5 at effort max (batch) | $18.27 |
+| English translation | Claude Opus 5.5 at effort max (batch) | $32.33 |
+| independent check of the English | OpenAI gpt-6-astra at reasoning effort max (Flex) | $10.97 |
+| final English (review and corrections) | Claude Opus 5.5 at effort max (batch) | $8.55 |
 | **total of the API steps** | | **$146.54** |
 
 API costs are computed from the token counts at the published batch and Flex prices.

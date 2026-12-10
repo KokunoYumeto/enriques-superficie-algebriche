@@ -27,7 +27,7 @@ as printed and as a corrected text, with editable LaTeX.
 
 - **Scan:** Maxim Leyenson.
 - **Transcription:** AI-transcribed by OpenAI gpt-6-astra at reasoning effort max (Responses API, Flex) from the scan.
-- **Edition:** AI-produced typesetting and corrections by ChatGPT (Pro mode); further corrections by Claude (Anthropic).
+- **Edition:** AI-produced typesetting and corrections by ChatGPT (Pro mode); further corrections by Claude Opus 5.5 (Anthropic) at effort max.
 - **Audits:** the whole book audited page by page against the scans, in six audits, by ChatGPT (Pro mode).
 - **This version:** the audits' findings carried into the text (transcription errors corrected, doubtful readings
   settled, the corrected text) by Claude Opus 5.5 at effort max (Message Batches API). The English is AI-translated by Claude Opus 5.5 at effort max (Message Batches API) from the Italian
@@ -68,7 +68,7 @@ in this work and object to its publication here, please open a GitHub issue and 
 
 [Sponsor this work](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-11-08/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-11-08/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-11-08/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-11-08/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10/enriques_superficie_algebriche_EN_corrected.pdf

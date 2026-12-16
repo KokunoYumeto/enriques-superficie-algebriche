@@ -42,7 +42,7 @@ No human has proofread the edition. Errors certainly remain: please report them 
   - **Dubbio** (51): a reading the scan does not settle;
   - **Stampa** (201): an apparent misprint or slip of the 1949 print. The text as printed keeps what is
     printed, and the note gives the likely intended reading; in the corrected text the note reads **Corretto** where
-    the correction was made.
+    the correction was made (179 notes) and **Stampa** where the text is left as printed (22).
 
   Changing `\shownotestrue` to `\shownotesfalse` in the preamble hides these notes. The English has no margin notes.
 - Pages 284–285 are missing from the scan. The gap is marked, and nothing has been reconstructed. Part of p. 186 is
@@ -68,7 +68,7 @@ in this work and object to its publication here, please open a GitHub issue and 
 
 [Sponsor this work](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN_corrected.pdf

@@ -43,7 +43,7 @@ Nessuna persona ha riletto l'edizione. Restano certamente degli errori: segnalat
   - **Dubbio** (51): una lettura che la scansione non decide;
   - **Stampa** (201): un probabile refuso o una svista della stampa del 1949. Il testo come stampato conserva
     ciò che è stampato e la nota dà la lettura probabilmente voluta; nel testo corretto la nota dice **Corretto** dove
-    la correzione è stata fatta.
+    la correzione è stata fatta (179 note) e **Stampa** dove il testo resta come stampato (22).
 
   Sostituendo `\shownotestrue` con `\shownotesfalse` nel preambolo si nascondono queste note. L'inglese non ha note
   nel margine.
@@ -74,7 +74,7 @@ detenete diritti su quest'opera e vi opponete alla sua pubblicazione qui, aprite
 
 [Sostieni questo lavoro](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-10-r2/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN_corrected.pdf

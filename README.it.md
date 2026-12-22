@@ -7,6 +7,9 @@ prefazione di Guido Castelnuovo (Bologna: Nicola Zanichelli, 1949). Questa edizi
 Castelnuovo, la prefazione dell'autore, l'indice, l'introduzione e gli undici capitoli) in italiano e in inglese,
 ciascuno come testo stampato e come testo corretto, con i sorgenti LaTeX modificabili.
 
+**La scansione è di Maxim Leyenson**, che l'ha data a questo progetto quando cercavamo il libro
+([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)).
+
 | | come stampato | corretto |
 |---|---|---|
 | **Italiano** | [PDF][it-pdf] · [LaTeX](enriques_superficie_algebriche.tex) | [PDF][itc-pdf] · [LaTeX](enriques_superficie_algebriche_corretto.tex) |

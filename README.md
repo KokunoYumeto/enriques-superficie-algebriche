@@ -7,6 +7,9 @@ Castelnuovo (Bologna: Nicola Zanichelli, 1949). This edition gives the whole boo
 preface, the table of contents, the introduction and the eleven chapters) in Italian and in English, each as the text
 as printed and as a corrected text, with editable LaTeX.
 
+**The scan was made by Maxim Leyenson**, who gave it to this project when we were looking for the book
+([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)).
+
 | | as printed | corrected |
 |---|---|---|
 | **Italian** | [PDF][it-pdf] · [LaTeX](enriques_superficie_algebriche.tex) | [PDF][itc-pdf] · [LaTeX](enriques_superficie_algebriche_corretto.tex) |

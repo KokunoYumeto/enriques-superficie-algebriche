@@ -62,7 +62,7 @@ first four audits, Part 2 (Capitoli VII–XI) together with the audit of Capitol
 text and the scans at hand, to settle the points where audits disagreed and to quote Enriques exactly. Claude Opus 5.5
 at effort max (Message Batches API) then rewrote the 112 sentences of Part 1 that spoke of how the commentary was made ("the supplied audits") so that they
 speak to the reader of the book; a script checked that no other line changed and that every formula and reference was
-kept ($1.36). The commentary has 317 pages and is published separately:
+kept ($1.36). The commentary has 310 pages (version of 22 December 2026) and is published separately:
 [enriques-superficie-algebriche-commentary](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary).
 
 ## 6. This version: the text as printed, the corrected text, and the English
@@ -113,3 +113,19 @@ All three steps used Claude Opus 5.5 through Anthropic's Message Batches API (re
 | **total of the API steps** | | **$146.54** |
 
 API costs are computed from the token counts at the published batch and Flex prices.
+
+## 9. The version of 22 December 2026
+
+Claude Opus 5.6 (Anthropic) at effort max prepared this version.
+
+- **Glossary.** 87 Italian terms with the English equivalents used in the translation. A script confirmed that both words stand
+  on the page named. Each reference was looked up in the work cited; for Zariski's *Algebraic Surfaces* in its table of contents
+  and its index.
+- **Guide to the notation,** in Italian and in English. Every sign was looked up on the pages named.
+- **Margin notes.** The formulas in the notes are set as formulas. One note (170, p. 349) is taken out, because the print is right:
+  curves of order 8 through fifteen of the sixteen common points of two quartics need not pass through the sixteenth, while
+  quintics must. The texts themselves are unchanged.
+- **Commentary.** The wording was revised in 444 paragraphs: it is less blunt, sentences on how the text was made are out, and
+  references to "Part 1" now name the chapter.
+- **One document.** The corrected Italian text, the corrected English translation and the commentary were set as one linked
+  document for Hexagon ([2612.03254](https://hexagonmath.org/2612.03254)), with the authorization of Zanichelli, the publisher of the book.

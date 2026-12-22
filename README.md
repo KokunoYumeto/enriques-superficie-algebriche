@@ -19,8 +19,11 @@ as printed and as a corrected text, with editable LaTeX.
   its reason in [`corrections_corretto.csv`](corrections_corretto.csv) (Italian) and
   [`corrections_corrected_en.csv`](corrections_corrected_en.csv) (English). Corrections that would rewrite Enriques's
   arguments are not made in his text; the commentary discusses them.
-- **Commentary:** a mathematical commentary on the whole book (317 pages) is a separate companion:
+- **Commentary:** a mathematical commentary on the whole book (310 pages) is a separate companion:
   [enriques-superficie-algebriche-commentary](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary).
+- **In one document:** the corrected Italian text, the corrected English translation and the commentary, linked page by page, are on
+  Hexagon: [2612.03254](https://hexagonmath.org/2612.03254). Zanichelli, the publisher of the book, has authorized the free publication of that edition there
+  (22 December 2026).
 - **How it was made:** [METHODOLOGY.md](METHODOLOGY.md), with the prompts used and the costs.
 
 ## How it was made
@@ -32,6 +35,7 @@ as printed and as a corrected text, with editable LaTeX.
 - **This version:** the audits' findings carried into the text (transcription errors corrected, doubtful readings
   settled, the corrected text) by Claude Opus 5.5 at effort max (Message Batches API). The English is AI-translated by Claude Opus 5.5 at effort max (Message Batches API) from the Italian
   as printed. A second model (OpenAI gpt-6-astra at reasoning effort max (Responses API, Flex)) read the English against the Italian; the problems it found were judged and fixed by Claude Opus 5.5 at effort max (Message Batches API).
+- **Version of 22 December 2026:** the glossary, the guide to the notation and the formulas in the margin notes are by Claude Opus 5.6 (Anthropic) at effort max.
 
 No human has proofread the edition. Errors certainly remain: please report them as issues, with the page.
 
@@ -40,11 +44,13 @@ No human has proofread the edition. Errors certainly remain: please report them 
 - The original page numbers stand in the inner margin; the table of contents links to them.
 - Numbered notes in the outer margin of the Italian edition:
   - **Dubbio** (51): a reading the scan does not settle;
-  - **Stampa** (201): an apparent misprint or slip of the 1949 print. The text as printed keeps what is
+  - **Stampa** (200): an apparent misprint or slip of the 1949 print. The text as printed keeps what is
     printed, and the note gives the likely intended reading; in the corrected text the note reads **Corretto** where
-    the correction was made (179 notes) and **Stampa** where the text is left as printed (22).
+    the correction was made (179 notes) and **Stampa** where the text is left as printed (21).
 
   Changing `\shownotestrue` to `\shownotesfalse` in the preamble hides these notes. The English has no margin notes.
+- An appendix at the end explains the signs of the book, with the pages where they are introduced. The English files also have an
+  Italian–English glossary of 87 terms, each with a reference to a work in English that uses the term.
 - Pages 284–285 are missing from the scan. The gap is marked, and nothing has been reconstructed. Part of p. 186 is
   obscured in the scan and part of p. 368 is covered by another leaf; both places carry a notice. If you can supply
   scans of these pages, please open an issue.
@@ -68,7 +74,7 @@ in this work and object to its publication here, please open a GitHub issue and 
 
 [Sponsor this work](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_EN_corrected.pdf

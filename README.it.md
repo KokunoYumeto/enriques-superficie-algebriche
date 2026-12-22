@@ -28,7 +28,7 @@ ciascuno come testo stampato e come testo corretto, con i sorgenti LaTeX modific
 
 ## Come è stata fatta
 
-- **Scansione:** Maxim Leyenson.
+- **Scansione:** **Maxim Leyenson**, che ha digitalizzato il volume a stampa e ha dato la scansione a questo progetto ([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)). Senza di essa questa edizione non esisterebbe.
 - **Trascrizione:** prodotta da IA (OpenAI gpt-6-astra con reasoning effort max (Responses API, Flex)) dalla scansione.
 - **Edizione:** impaginazione e correzioni prodotte da IA (ChatGPT, modalità Pro); altre correzioni: Claude Opus 5.5 (Anthropic) con effort max.
 - **Revisioni:** l'intero libro è stato confrontato pagina per pagina con le scansioni, in sei revisioni, da ChatGPT

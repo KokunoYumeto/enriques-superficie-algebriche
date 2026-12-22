@@ -28,7 +28,7 @@ as printed and as a corrected text, with editable LaTeX.
 
 ## How it was made
 
-- **Scan:** Maxim Leyenson.
+- **Scan:** **Maxim Leyenson**, who scanned the printed book and gave the scan to this project ([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)). Without it this edition would not exist.
 - **Transcription:** AI-transcribed by OpenAI gpt-6-astra at reasoning effort max (Responses API, Flex) from the scan.
 - **Edition:** AI-produced typesetting and corrections by ChatGPT (Pro mode); further corrections by Claude Opus 5.5 (Anthropic) at effort max.
 - **Audits:** the whole book audited page by page against the scans, in six audits, by ChatGPT (Pro mode).

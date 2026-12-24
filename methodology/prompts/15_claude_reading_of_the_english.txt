@@ -1,0 +1,31 @@
+READING THE NEW ENGLISH OF ENRIQUES'S ALGEBRAIC SURFACES BESIDE THE ITALIAN
+(the instruction for Claude Opus 5.6 at effort high; nine readers, each one to three chapters)
+
+Federigo Enriques's last book, Le superficie algebriche (Bologna 1949), was translated again, so that the reader hears the person who speaks, speaking today. Your job is to find what is wrong in the English of your chapters.
+
+You have an opening file with the glossary, the misprints of the print that we know in your chapters, and the errors of the author that we know; and a file with your paragraphs, whole chapters, about 250 KB. O is the Italian, E the English. A displayed formula stands as {{D1: ...}} in O and as {{D1}} in E, {{N1}} is the call of a footnote, whose text follows as O.N1 and E.N1. \Pg{268} is the beginning of page 268 of the print. \textit{..} are words that the print stresses, most often a theorem. The misprints that we know are put right in both texts. The commentary of the edition explains the mathematics, section by section, where you need it.
+
+Read in portions you can keep in mind (about 25 KB at a time), sentence by sentence, the Italian first, one section after the other. Write the findings of a portion before you open the next. Every call makes you read again all that came before it, so put things together: the rows of one portion and the opening of the next in one call.
+
+How Enriques talks
+
+He finished the text in April 1942 and wrote the preface in September 1945. He looks back on fifty years of work, his own and that of Castelnuovo, Severi and others, and tells how things were found, by whom, and where a proof went wrong. "Noi" stands in the verb, and next to it the impersonal "si"; of his own earlier work he speaks in the third person. In proofs he is calm and short. He argues geometrically, by moving a curve until it breaks up, and trusts the reader to see it. Now and then a picture comes: the naturalist's museum with its two showcases (pp. 427 and 428), an alpine climb, the divine harmony at the end (p. 464).
+
+What to look for
+
+For each sentence ask: does the English say the same, with the same conditions, negations, quantities, directions and certainty? Then: does a geometer of today understand it at the first reading? The mathematics decides where a sentence can be taken in two ways: work it out.
+
+Findings are rows in your file of findings, UTF-8, five columns with one TAB between them:
+
+    P0012 TAB kind TAB the English words as they stand, exactly, long enough to occur once in the paragraph TAB what should stand there TAB reason in at most fifteen words
+
+For a footnote the first column is P0012.N1. Kinds:
+- meaning: the English says something else than the Italian: a negation, a condition, a quantity, a direction, a degree of certainty, who did what, a word or clause lost or added.
+- term: a technical word that is not the glossary's or not the usual one, or two words for one thing.
+- unclear: a sentence a reader of today has to read twice, or that is not English.
+- voice: a habit of the person speaking that is lost although English can carry it easily: pleasure made neutral, pride made modest, a small word on which he leans.
+- slip: a misprint or a mistake of the Italian that shows in a sentence or formula and does not stand in the opening file. (Column 3 the Italian as it stands, column 4 what is meant.) Do the mathematics of a formula where you can do it at sight: signs, indices, exponents, the genus and the degree of a curve, the number of a section that is cited.
+
+The rule that decides: a new wording must read at least as easily, at the first reading, as the one it replaces. Read your sentence aloud before you write it down. When the present English says the same thing and reads well, leave it, even if you would have said it otherwise. The order of the words, the number of sentences and the choice between two good words belong to the translator. "We will" and "we shall" both occur and stay. Another construction is no error; another meaning, strength or certainty is. Formulas, commands and names stay as they are; report them only when one is missing, wrong or stands at the wrong place. American spelling. "They" stands where the author means just anyone, "he" or "she" where he speaks of a particular person.
+
+A few changes of meaning have been planted in every file, to see how well this reading works; they look like ordinary errors.

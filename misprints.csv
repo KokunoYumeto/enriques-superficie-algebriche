@@ -1,0 +1,342 @@
+number,page,as_printed,meant,marked_in_the_english,reason
+1,3,la trasformata di $F$,la trasformata di $f$,yes,$F$ is itself the transform of $f$.
+2,11,$\infty^1$ e non $\infty^3$ iperpiani,$\infty^2$ e non $\infty^3$ iperpiani,yes,"Each of the $\infty^1$ tangent planes lies in a pencil of hyperplanes, so these hyperplanes are $\infty^2$. The contradiction with $\infty^3$ remains."
+3,11,curva doppia $C$ di $\Phi$,curva doppia $\bar{C}$ di $\Phi$,yes,The double curve of $\Phi$ is $\bar{C}$; $C$ stands for curves on $F$.
+4,12,$\bar{K}_3$ della $C$,$\bar{K}_3$ della $\bar{C}$,yes,"$\bar{K}_3$ is a component of $\bar{C}$, as under a) and b) just before."
+5,12,la curva $\bar{K}_1$ … un punto di $\bar{K}_1$,la curva $K_1$ … un punto di $K_1$,yes,"The curve whose projection must stay the same is $K_1$ on $F$, as the clauses around it say."
+6,19,Un sistema lineare $C$,Un sistema lineare $|C|$,yes,Linear systems are written between bars.
+7,22,di grado $mn$,di grado $mn^2$,yes,Two sections by cones of order $n$ meet on a surface of order $m$ in $mn^2$ points.
+8,24,\textsc{E. Barber},\textsc{S. F. Barber},yes,The paper of 1935 is by S. F. Barber and O. Zariski.
+9,24,Journal of Mathematik,Journal of Mathematics,no,
+10,27,essere contenuti,essere contenute,no,It refers to the curves.
+11,30,nello $S_r$,nello $S_R$,yes,The image $\Phi$ lies in $S_R$.
+12,30,una curva $C$ di $|C|$ … una curva $K$ di $|K|$,una curva $K$ di $|K|$ … una curva $C$ di $|C|$,yes,"By the paragraph before, the spaces of the first series cut the curves $K$ and those of the second the curves $C$."
+13,30,siano partiti,siamo partiti,no,
+14,34,si traformerà,si trasformerà,no,
+15,37,ad un sistena,ad un sistema,no,
+16,37,"$+\,\omega_3$","$+\,\omega_s$",yes,"The curves are $\omega_1$, …, $\omega_s$, as in the line before."
+17,39,trasformata $\omega_1$,trasformata $\omega_2$,yes,"The curve that comes from $O_2$, and counts twice in $\omega+\omega_1+2\omega_2$, is $\omega_2$."
+18,39,\textsc{E. Barber},\textsc{S. F. Barber},yes,As on p. 24.
+19,39,Ann. Journ. of Math.,Amer. Journ. of Math.,yes,The paper of Barber and Zariski is in the \emph{American Journal of Mathematics}.
+20,39,"\textsc{Enriques}$\,{}^{(2)}$","\textsc{Enriques}$\,{}^{(3)}$",yes,Note 3 names the place in Enriques and Chisini. Note 2 explains the branch at $O_1$.
+21,39,"Libro I, vol. II","Libro IV, vol. II",yes,Volume II contains Books III and IV; for infinitely near points p. 24 cites Book IV.
+22,43,Libro XV,Libro IV,yes,§ 39 of Chapter IV of Book IV begins on p. 634 of volume II. The \emph{Lezioni} have six books.
+23,44,$\dfrac{(\partial\varphi\varphi_3)}{\partial x_4}$,$\dfrac{\partial(\varphi\varphi_3)}{\partial x_4}$,yes,As in all the other entries.
+24,46,"$+\,-n\frac{\partial f}{\partial x_i}$",$-n\frac{\partial f}{\partial x_i}$,yes,The page ends with $+$ and the next one begins with $-$. The minus sign belongs to the expansion by the first row.
+25,48,gli intorni dei punti $O$ ed $O'$,gli intorni dei punti $O'$ ed $O$,yes,"The formula below adds $O'$ to $|C_j+3L|$ and $O$ to $|3C+L_j|$, as the multiplicities require."
+26,49,$|C_j+3L|$ ed $|L_j+3C|$,$|L_j+3C|$ ed $|C_j+3L|$,yes,The same exchange as just before: $O$ belongs to $|L_j+3C|$.
+27,49,punt base,punti base,no,
+28,50,dalle sezioni piane,delle sezioni piane,no,
+29,58,la molteplicità,le molteplicità,no,
+30,65,Indroduzione,Introduzione,no,
+31,70,dello $r$-plo,dello $(r-1)$-plo,yes,The curves $|(rC)'|=|C'+(r-1)C|$ of the same sentence cut the canonical series and $r-1$ times the characteristic series.
+32,71,dello $r$-plo,dello $(r-1)$-plo,yes,The degree $2\pi-2+(r-1)n$ in the same sentence asks for it.
+33,77,curve $C_4$,curve $C_7$,yes,"The quadrics through $a'$ cut $F_4$ in curves of order $8-1=7$, which the same page calls $C_7$."
+34,77,delle $C_4$,delle $C_7$,yes,The same curves.
+35,79,aventi in $O$,aventi in $A$,yes,The fundamental point of these transformations is the point $A$ of the branch curve.
+36,79,$i$ volte $A$ per,$i$ volte per $A$,no,Two words are exchanged.
+37,79,"Bd. III, 1861","Bd. III, 1870",yes,"Clebsch’s paper is in volume 3, of 1870. The journal began in 1869."
+38,84,dal $4^{\mathrm{o}}$ ordine,del $4^{\mathrm{o}}$ ordine,no,
+39,84,di questa,di questo,no,It refers to the point $O$.
+40,87,il grado $-\nu$,il grado $\nu$,yes,$\nu=\theta\theta=-1$ (p. 86).
+41,87,$-\nu=-\nu_0-\nu_1+2$,$\nu=-\nu_0-\nu_1+2$,yes,$(\theta_0+\theta_1)^2=-\nu_0-\nu_1+2$ is $\theta\theta=\nu$.
+42,88,cfr. § 7,cfr. § 8,yes,Double planes are treated in § 8.
+43,91,un'aggiunta $\varphi_{n-4}$,un'aggiunta $\varphi_{n-3}$,yes,"The section of a $\Phi_{n-4}$, together with a line, has the order $n-3$."
+44,92,del punto,dal punto,no,
+45,92,le $\psi_{2n-8}$,le $\psi_{4n-8}$,yes,"The surface $z^2=f(xy)$ has the order $2n$, so its biadjoints have the order $4n-8$. A surface of order $2n-8$ could not have a point of multiplicity $2n-2$."
+46,95,supeficie,superficie,no,
+47,98,le $C$ di essa,le $C$ di esso,no,It refers to the pencil.
+48,99,e suoi poli,e i suoi poli,no,
+49,101,contenerle,contenerli,no,It refers to the double points.
+50,102,contenerle,contenerli,no,It refers to the double points.
+51,102,contenerle,contenerla,no,It refers to the curve $C$.
+52,103,"$C$, d'ordine $n$","$C$, d'ordine $m$",yes,"The curve has the order $m$ and the surfaces have the order $n$, as in $nm-p+1$ in the same sentence."
+53,103,alle totalità,alla totalità,no,
+54,108,abbiano definito,abbiamo definito,no,
+55,109,sezioni piane di $s$,sezioni piane di $F$,yes,$\pi$ is the genus of the plane sections of $F$; $s$ is the order of the surfaces that cut it.
+56,109,$-\dfrac{s(s-1)}{2}n$,$+\dfrac{s(s-1)}{2}n$,yes,"The expression for $\pi_s$ just before has the plus sign, and the identity holds only with it."
+57,111,e dalla serie,e della serie,no,
+58,111,su $|L|$,su $L$,yes,The series is cut out on the curve $L$.
+59,111,su $|L|$,su $L$,yes,It is the curve $L$ that was supposed to belong to an irreducible system.
+60,112,designare con $|L_s|$,designare con $|L'_s|$,yes,"What is named here is the adjoint system. In the next sentence it is $|L'_s|$, and $|L_s|$ is the system of the sections."
+61,115,$p_a+\pi_s-1$,$p_a+\pi_{s+1}-1$,yes,"The surfaces $\Phi_{n-3+s}$ cut the adjoint of the system $|(s+1)C|$, as the order $2\pi-2+sn$ shows."
+62,115,della superficie $\Phi$,delle superficie $\Phi$,no,
+63,116,$p_a+\pi_{h-2}-1+\delta_{h-1}$,$p_a+\pi_{h-1}-1+\delta_{h-1}$,yes,The adjoint surfaces of order $n-3+(h-2)$ belong to $|(h-1)C|$ (see p. 115).
+64,116,$p_a+\pi_{h-3}+\delta_{h-2}+\delta_{h-1}$,$p_a+\pi_{h-2}-1+\delta_{h-2}+\delta_{h-1}$,yes,"The index is shifted in the same way, and the $-1$ of the virtual dimension is missing."
+65,116,"$s=1,2,\ldots$","$s=0,1,2,\ldots$",yes,The sum just before begins with $\delta_0$.
+66,117,$\pi-2+n-1$ anzichè $\pi-2+n$,$\pi-2+2n-1$ anzichè $\pi-2+2n$,yes,Two series of dimension $\pi-2+n$ that share one of dimension $\pi-1$ have a sum of dimension at least $\pi-3+2n$.
+67,118,sezioni piane $C$ di $f$,sezioni piane $C$ di $F$,yes,The surface is $F$ everywhere.
+68,119,se zione,sezione,no,
+69,119,sezione di $f$,sezione di $F$,yes,As on p. 118.
+70,120,$n=0$,$d=0$,yes,"There is no double curve, so its order $d$ is 0; $n$ is the order of the surface."
+71,123,d’un ordine $m$ … 8 punti base $s$-pli,d’un ordine $4m$ … 8 punti base $m$-pli,yes,"$F_{2n}$ cuts the quadric in a curve of order $4n=s\cdot4m$ with points of multiplicity $n=s\cdot m$. Projected from one of the base points, a curve of order $4m$ gives the $C_{3m}$ of the next sentence."
+72,124,$\bar{C}=|C-\theta|$,$|\bar{C}|=|C-\theta|$,yes,"Linear systems are written between bars, $|\bar{C}|$ too in the next clause."
+73,124,$n=\bar{n}-\nu$,$n=\bar{n}+\nu$,yes,"$\theta$ is fundamental for $|C|$ and has the degree $-\nu$, so $\bar{n}=(C-\theta)^2=n-\nu$."
+74,127,addittivo,additivo,no,
+75,129,$|L_1|=|D|$,$|L_s|=|D|$,yes,"The large system is $|L_s|=|sL|$, as in § 8."
+76,130,delle serie completa,della serie completa,no,
+77,130,$\dfrac{s^2}{2}n-s\pi-\dfrac{s}{2}n+s-1$,$p_a+\dfrac{s^2}{2}n-s\pi+\dfrac{s}{2}n+s$,yes,This is $p_a+n_s-\pi_s+1$ with the values of $n_s$ and $\pi_s$ just found.
+78,133,RiemannRoch,Riemann-Roch,no,
+79,133,genere e grado,grado e genere,yes,$n_1$ is the degree and $\pi_1$ the genus.
+80,136,$(CD)$ maggiore di $n-\pi$,$(CD)$ maggiore di $\pi-n$,yes,§ 8 adds $D$ to $|C|$ under the condition $(CD)\geq\varrho-\nu$; here $|C|$ is added to $|D|$.
+81,136,"Math. Annalen, 1892","Math. Annalen, 1889",yes,"Segre's paper, the second part of the \emph{Recherches générales}, is in volume 34, of 1889."
+82,139,$g_{2\pi-2-n}^{p-i}$,$g_{2\pi-2-n}^{p-i-1}$,yes,The series cut by $|K|$ has the dimension $p-1-i$. The formula $r=p+n-\pi+1-i$ that follows needs this.
+83,142,della teoria,nella teoria,no,
+84,145,non sia abbia,non si abbia,no,
+85,146,indipendenti dal sistema residuo,indipendenti del sistema residuo,no,
+86,146,e quindi l'indice di specialità della serie segata,e quindi la serie segata,yes,The subject is the series. Its index of speciality comes later in the sentence.
+87,148,quella segata da questo stesso sistema,quella di questo stesso sistema,yes,What is meant is that the series has the same dimension as the system $|C+K|$.
+88,149,$m=st+2\varrho-2-r$,$m=st+2\varrho-2-\nu$,yes,"$L$ has the degree $\nu$, and it meets $K$ in $2\varrho-2-\nu$ points."
+89,150,diminuisce … e quindi di $\varrho-1$ la sua dimensione virtuale,… e quindi aumenta di $\varrho-1$ la sua dimensione virtuale,yes,"The virtual dimension $p_a+n-\pi+1$ changes by $-\nu+(\nu+\varrho-1)=\varrho-1$, so it grows. Only in this way is $\omega=\omega'+\varrho$."
+90,154,"sia $A_1$, un numero","sia $A_1$, ha un numero",no,The verb is missing.
+91,155,della serie $(CL')$,della serie $(DL')$,yes,"The canonical series of $D=C+L$ is cut by $C+L'$, so what remains of it after $CD$ is cut by $L'$ on $D$."
+92,157,del fascio,dal fascio,no,
+93,158,Le possibilità,La possibilità,no,
+94,159,i sistema,il sistema,no,
+95,159,$P_i=p+\frac{i(i-1)}{2}p^{(1)}$,$P_i=p+\frac{i(i-1)}{2}(p^{(1)}-1)+1$,yes,"So on p. 223. For $i=2$ both forms give $p+p^{(1)}$; for $i=3$ the printed one is too large by 2 (on p. 305 $p=1$, $p^{(1)}=2$ and $P_3=5$)."
+96,160,con $n$ e $k$,con $n$ e $\pi$,yes,The formulas that follow have $\pi$ for the genus.
+97,160,addittivo,additivo,no,
+98,160,$n<\pi-1$,$n\leq\pi-1$,yes,From $p+n-\pi+1\leq1$ and $p\geq1$ only this follows. The argument is not affected.
+99,164,$\delta_1\delta_2$ e $\delta$,"$\delta_1,\delta_2$ e $\delta$",yes,Three numbers are listed.
+100,165,$m_1+m_2+4$,$m_1+m_2-4$,yes,The order of the adjoint surfaces is $m_1+m_2-4$ everywhere else in this calculation.
+101,169,segata dalle $C_2$,segata dalle $C_1$,yes,The curve with the $r$-fold point belongs to $|C_1|$ and meets each branch in $r$ points there.
+102,170,serie segata,serie segate,no,
+103,170,$(C_2L)$,$(C_2L_1)$,yes,$m_2=2s+2\pi_2-2-\sigma$ counts the points in which $C_2$ meets the residual curve $L_1$.
+104,172,dato dalla,data dalla,no,
+105,173,$(\pi-2)(2n+2\varrho-2)$,$(2\pi-2)(2n+2\varrho-2)$,yes,"A curve $C$ that counts twice stands for $2\pi-2$ curves with a node, as the sentence before says."
+106,173,\textsc{P. Bonnesen},\textsc{T. Bonnesen},yes,"The text of the same page has T. Bonnesen. (In the title of the journal, \emph{Royal} should be \emph{Royale}.)"
+107,174,segato su $F$ delle polari,segato su $F$ dalle polari,no,
+108,175,della formula (2),dalla formula (3),yes,The expression for $d$ is formula (3) on p. 174.
+109,175,$2n^2-7n+15+2\pi(n-7)$,$2n^2-7n+15+2\pi(n-7)-p^{(1)}$,yes,"With $C^2=n$, $CK=2\pi-2-n$ and $K^2=p^{(1)}-1$ the product has the term $-p^{(1)}$, which (6) has too."
+110,175,$2n^2+n+14+2\pi(n-7)-p^{(1)}$,$2n^2-7n+15-\tau+2\pi(n-7)-p^{(1)}$,yes,From $(C_jD)=\alpha+\tau$ and the value of $(C_jD)$ just found. The values of $t$ and $\tau$ on p. 176 satisfy the equation only in this form.
+111,176,di un fascio $|C|$,di un sistema $|C|$,yes,"The characters are those of the $\infty^3$ system $|C|$ chosen in § 4, not of a pencil."
+112,176,"$\delta$, $I$, $\varrho$, …","$\delta$, $I$, $d$, $\varrho$, …",yes,Seven characters are announced and six are printed. The missing one is $d$.
+113,176,le (1) e (2),le (1) e (3),yes,"$I$ is given by (1), and $d$ by (3)."
+114,182,$3(n+6\pi-k)$,$3(n+6\pi)-k$,yes,By the fourth of the formulas A) the invariant is $3(n+6\pi)-k=12p_a-3p^{(1)}+33$.
+115,182,\textsc{G. H. Zeuthen},\textsc{H. G. Zeuthen},yes,As on pp. 167 and 180.
+116,184,"Cap. III, § 7","Cap. III, § 8",yes,Double planes are treated in § 8.
+117,185,diramazione $D$ … la $D$,diramazione $d$ … la $d$,yes,"Here $d$ is the branch curve on $f$, and $D$ the curve of the coincidences on $F$."
+118,187,$+4\chi-3$,$+4\chi-3\nu$,yes,$s=2(\varrho+\varepsilon+\chi)-2-\nu$ brings $-3\nu$ into the formula for $24(P_a+1)$. On p. 188 its place is taken by $-3N^2$.
+119,187,i valore,il valore,no,
+120,190,punti di concidenza,punti di coincidenza,no,
+121,190,hyperellitpiques,hyperelliptiques,no,
+122,191,"§ II, 8","Cap. II, § 8",yes,As at the top of the same page.
+123,194,$\pi=\dfrac{m}{2}-n+1$,$\pi=m-n+1$,yes,"A line covered $n$ times, with $2m$ simple branch points, has the genus $m-n+1$."
+124,199,passessing,possessing,no,
+125,199,Proc. Mat. Accad.,Proc. Nat. Acad.,yes,Proceedings of the National Academy of Sciences.
+126,199,cu sui $F$,su cui $F$,no,
+127,205,$-\Sigma i^2$ (three times),$-\Sigma i$,yes,"A base point of order $i$ takes $i$ from the number $2\pi-2-n$, because the exceptional curve that comes from it belongs to the canonical curves and meets $L$ in $i$ points. The argument is not affected."
+128,206,Toveremo,Troveremo,no,
+129,208,$m=n-2d-3k$,$m=n^2-2d-3k$,yes,Two plane curves of order $n$ meet in $n^2$ points.
+130,208,$\geq r+\omega=m-\pi+\omega$,$\geq r+\omega-1=m-\pi+\omega$,yes,"A system of dimension $r+\omega$ cuts a series of dimension $r+\omega-1$ on one of its curves, and $r=m-\pi+1$."
+131,212,sulla su $K_j$ dalle curva,sulla $K_j$ dalle curve,no,
+132,212,con curva una $L$,con una curva $L$,no,
+133,214,per $\omega=0$,per $\omega'=0$,yes,The formula is written with $\omega'$.
+134,218,$(K\cdot K_j)$,$(K\cdot K_i)$,yes,The derivative is taken with respect to $s_i$.
+135,218,sussite,sussiste,no,
+136,222,curve canonica,curva canonica,no,
+137,222,$-d=n-(2\pi-2)$,$-d=(2\pi-2)-n$,yes,"The canonical curves meet $C$ in $2\pi-2-n$ points, a negative number here. The order $2\pi-2-d$ in the next sentence needs this sign too."
+138,223,$|C'''|=|C''|$,$|C'''|=|C'|$,yes,"Twice a canonical curve is zero here, so the third adjoint coincides with the first."
+139,226,un'altro,un altro,no,
+140,228,una parte $(n-1)$-ma,una parte $n$-ma,yes,"The canonical curve is the elliptic component taken $n-1$ times, and $L$ together with $n-2$ times this component is bicanonical."
+141,230,definite,definita,no,It refers to the involution.
+142,230,curva tricanonica $D_3$,curva tricanonica $D_9$,yes,"The tricanonical curve is the branch curve $D_9$, as the same paragraph says."
+143,233,dedurebbe,dedurrebbe,no,
+144,243,$C_1$ e $C'_2$,$C'_1$ e $C'_2$,yes,"The curves $C'_1+|2C_2|$ belong to $|K|$, so both base points lie on $C'_1$."
+145,244,con 4 punti doppi,con 5 punti doppi,yes,"They are $O$, the two tacnodes and the double points infinitely near to these. So $\frac{6\cdot9}{2}-5\cdot3=12$, and p. 245 names all five."
+146,245,"$q=QO$ e tangenti a $K_3$ in $A_1$, $A_2$, $A_3$, $A_4$",$q=QO$,yes,Repeated from the lines before. With $K_3$ the curve $D_6$ varies in the whole system of the sextics that have the two tacnodes and the double point.
+147,247,connesssa,connessa,no,
+148,248,sisema,sistema,no,
+149,250,6 condizioni,7 condizioni,yes,"One condition for a double point, and six more to make it triple. The 6 further on is right, because there the surface already has a double point."
+150,251,siano valsi,siamo valsi,no,
+151,252,le $C_m$ hanno il genere $\pi$,le $C_n$ hanno il genere $\pi$,yes,The equations that follow are formed with the characters of $C_n$.
+152,256,auf der Flaechen,auf den Flaechen,no,
+153,257,algebraics Varieties,algebraic Varieties,no,
+154,258,per $p>1$,per $p\geq1$,yes,"In Chapter VI, § 2, $P\geq2$ is found for $p=1$ too, and the case $p=0$ follows here."
+155,259,di $2d>d>1$,di $d>1$,yes,"The degree increases by $2d$ and the genus by $d$, so the dimension increases by $d$."
+156,260,"Sulla retta $OP$ … cioè $P$, $O$","Sulla retta $OB$ … cioè $B$, $O$",yes,"In type II, to which the note belongs, the fourfold point is $B$ and the exceptional line is $OB$."
+157,262,$P=2(p-1)+s-1$,$P=2(p-1)+s+1$,yes,"So on the next page, and as $M=10p+s+8=8p+P+9$ asks."
+158,263,$P=2(p-1)$,$P=2(p-1)+1$,yes,This is the case $s=0$ of $P=2(p-1)+s+1$.
+159,263,$p-1=n-3$,$p-1=n-3-s$,yes,For type III the same page has $p=n-2-s$.
+160,263,$2s-3$,$2(s-3)$,yes,"$s+1$ points of the plane have $2(s+1)-8$ projective invariants, and the sum that follows has $2(s-3)$."
+161,265,$A'+G_{d-1}$ … omologa ad $A$,$A+G_{d-1}$ … omologa ad $A'$,yes,"$A$ is the point of $C$, and $A'$ the point of $c$ that stands for the series."
+162,270,$\infty^3$ cubiche … $p=5$,$\infty^5$ cubiche … $p=6$,yes,A double point at $O$ and a passage through $O_1$ impose four conditions on the $\infty^9$ cubics.
+163,274,$C_7$ $(O^5O_1^2)$,$C'_7$ $(O^5O_1^2)$,yes,"In this paragraph the images in the plane have a stroke, and the curves of $\Phi_2$ have none."
+164,275,fuori di esso,fuori di essa,no,It refers to the double curve.
+165,275,ccaratterizzare,caratterizzare,no,
+166,277,dal sistema,del sistema,no,
+167,277,il piano $\alpha$ tocca $F_6$,il piano $\gamma$ tocca $F_6$,yes,"The plane $\gamma$ of the conic $C$ meets $F_6$ in $2C+2a$, as p. 280 says."
+168,277,dal piano fisso $\alpha$,dal piano fisso $\gamma$,yes,"The adjoint quadrics contain $C$ and $O$, which both lie in $\gamma$; so it is $\gamma$ that splits off."
+169,278,costituicsano,costituiscano,no,
+170,280,$AA_1D$,$AA_1B$,yes,"The exceptional line goes through $A$, $A_1$ and $B$; $D$ does not lie on it."
+171,281,le $F_9$,le $F_8$,yes,"The canonical surface is $F_8$. It cuts the cubic $\Phi_3$ in $2C_{12}$, a curve of order $24=3\cdot8$."
+172,284,$M=48-2n$ … $n=24$ … $p^{(1)}=25$,$M=50-2n$ … $n=25$ … $p^{(1)}=26$,yes,"So on p. 283, from $M=10p-2p^{(1)}+12$ with $p=4$ and $p^{(1)}=n+1$. The two limits follow from it."
+173,285,$\infty^4$ superficie $F'_8$,$\infty^{14}$ superficie $F'_8$,yes,"These surfaces answer to the quadrics of $S_4$, as the text says a few lines further on, and the quadrics are $\infty^{14}$. Only so does one find the 44 moduli."
+174,285,$F_8$,$F'_8$,yes,"These surfaces lie in $S_3$, where the text writes $F'_8$. The letter $F_8$ stands for the normal surface of $S_4$."
+175,286,varietà cubiche $S_4$,varietà cubiche di $S_4$,no,
+176,287,$\infty^2$ quadriche spezzate,$\infty^3$ quadriche spezzate,yes,"The second plane is arbitrary, and the planes of space are $\infty^3$."
+177,287,delle superficie,dalle superficie,no,
+178,288,$F'_8$,$F'_9$,yes,The surfaces are the projections of $F_9$; the lines that follow have $F'_9$.
+179,288,$\infty^{28+x+5}F'_8$,$\infty^{28+x+5}F'_9$,yes,The same surfaces $F'_9$ as in the lines before and after.
+180,290,contenuto in $F$,contenuto in $|F|$,yes,What contains it is the system $|F|$.
+181,293,nelle nota,nella nota,no,
+182,293,$|(3F)'|=F$,$|(3F)'|=|F|$,yes,"An equality of complete systems, as $|(2F)'|=|F|$ just before."
+183,293,$n=p-1$,$n=p-2$,yes,The $V_3^n$ of $S_{n+1}$ lies here in $S_{p-1}$.
+184,295,$p^{(1)}-1\leq2p-4$,$p^{(1)}-1\geq2p-4$,yes,This is Clifford's $n\geq2r$ with $n=p^{(1)}-1$ and $r=p-2$.
+185,295,$p^{(1)}\geq2p+1$,$p^{(1)}\geq2p-1$,yes,"The bound just found, $(p-1)(\pi-1)+1$ with $\pi\geq3$, is $2p-1$."
+186,295,$2p-3+s$,$2p-3+r$,yes,The number of the base points is $r$.
+187,296,nello $S_{p-2}$,nello $S_{p-1}$,yes,A canonical system of dimension $p-1$ has its image in $S_{p-1}$.
+188,296,$p=7$,$p=6$,yes,"The canonical curves are the images of all the $\infty^5$ conics, and $p^{(1)}=2p-3=9$."
+189,296,$p^{(1)}=4n-2$,$p^{(1)}=4n-1$,yes,$p^{(1)}=2p-3$ with $p=2n+1$; $4n-2$ is the degree of the canonical system.
+190,296,$p^{(1)}=4n-8$,$p^{(1)}=4n-7$,yes,$p^{(1)}=2p-3$ with $p=2n-2$; $4n-8$ is the degree of the canonical system.
+191,296,$p^{(1)}=4n-4$,$p^{(1)}=4n-3$,yes,$p^{(1)}=2p-3$ with $p=2n$; $4n-4$ is the degree of the canonical system.
+192,297,la serie $g_n^r$,le serie $g_n^r$,no,
+193,297,appartenenere,appartenere,no,
+194,299,retta $(p-4)$-pla,retta $(2p-7)$-pla,yes,"The planes through $r$ cut $F_{2p-3}$ in quartics besides $r$, and $2p-3-4=2p-7$. The line is $(p-4)$-fold for the surfaces $\Phi_{p-3}$."
+195,299,dello $S_{p-7}$,dello $S_{p-1}$,yes,"$F$ is a canonical surface of $S_{p-1}$, as the page before says."
+196,301,$p^{(1)}=11$,$p^{(1)}=9$,yes,They are the characters of Segre's sextic.
+197,303,$z^3+3p_8+q_{12}=0$,$z^3+3p_8z+q_{12}=0$,yes,The two equations beside it have the factor $z$.
+198,305,$p=1$,$p=2$,yes,The double quadric cone with the branch curve $C_{10}$ belongs to $p=2$ (§ 14).
+199,307,addittivo,additivo,no,
+200,308,$\infty^4$ superficie biaggiunte,$\infty^5$ superficie biaggiunte,yes,"They cut out on $F_9$ the bicanonical curves, which are $\infty^1$. Those that contain $F_9$ consist of it and a plane and are $\infty^3$. Together this makes $3+1+1=5$."
+201,308,della superficie $F_6$,della superficie $F_9$,yes,The tricanonical surface of § 16 is $F_9$.
+202,309,$(K_2-|\theta|)'$,$|(K_2-\theta)'|$,yes,"The system meant is the adjoint of the curve $K_2-\theta$, named just before."
+203,310,il genere delle $C$,il genere delle $C'$,yes,$7=4+p^{(1)}+3-1$ is the genus of the adjoint curves $C'$. The curves $C$ have the genus 4.
+204,311,triple bicanoniche,triple tricanoniche,yes,"The remark is about a cubic, counted three times, as a tricanonical model."
+205,312,in generele,in generale,no,
+206,313,della conica $C'$,della conica $C'_2$,yes,The conic is called $C'_2$ a few lines before.
+207,318,la la quartica,la quartica,no,
+208,318,di genere 2,di genere 1,yes,The quartic has the genus 1 just above and on the next page.
+209,318,al posto di una superficie,al suo posto una superficie,yes,The surface described here is the one that is put in place of the other.
+210,320,per la serie $g_{14}^{11}$,per la serie $g_{14}^{3}$,yes,The sextics of one system are only $\infty^3$. The complete series of order $14$ has the dimension $11$.
+211,320,$C_{12}$ d'ordine 12,$C_8$ d'ordine 8,yes,"The bicanonical curves have the genus $7$, and they cover plane sections of genus $2$ twice: $12=2\cdot2+8$."
+212,321,una $g_8^2$,una $g_8^1$,yes,The characteristic series of a net has the dimension 1.
+213,321,ciò orta,ciò porta,no,
+214,322,$C_{12}$ d'ordine 12,$C_{10}$ d'ordine 10,yes,"Type III is the double plane of pp. 314 and 315, with a branch curve of order 10."
+215,328,§ 2,§ 1,yes,The theorem is stated at the end of § 1 (p. 326).
+216,330,$q\geq-p$,$q\geq p$,yes,"The sentence before has $\infty^p$ inequivalent curves, and the next line has $p_g-p_a=p$."
+217,332,fade,falde,no,
+218,333,e dir vero,a dir vero,no,
+219,333,un questione,una questione,no,
+220,333,trasfornazione,trasformazione,no,
+221,335,$r=p+n-\pi+1$,$r=p_a+n-\pi+1$,yes,As in $r'=p_a+\nu-\varrho+1$ beside it.
+222,336,$G=S+LC$,$G_1=S+LC_1$,yes,"This is the second of the two groups, as the end of the sentence shows."
+223,337,$m$ punti base,$m$ punti doppi,yes,The fundamental lemma speaks of $m$ double points; the $m$ base points are there for every $\lambda$.
+224,338,successiva a $C$ e $C_1$,successiva a $C_0$ e $C_1$,yes,"The curves are $C_0$, $C_1$, $C_2$; $C$ is the variable curve."
+225,339,"Palermo, 1895","Palermo, 1896",yes,"The note is in volume X, of 1896, the year that the text gives too."
+226,341,in mamiera esplicita,in maniera esplicita,no,
+227,343,pag. 3 (27),(3) 27,yes,"Third series, volume 27, of 1910, pp. 55--108."
+228,349,$G_6^3$,$g_6^3$,yes,The series is called $g_6^3$ at the end of the sentence.
+229,350,serie $G$,serie $g$,yes,The characteristic series is called $g$.
+230,354,(§ 4),(§ 5),yes,"Here $p_g>0$, and that case of the theorem is in § 5."
+231,355,serie canonica di $|K|$,serie caratteristica di $|K|$,yes,"The deficiency in question is that of the characteristic series, as at the end of the paragraph."
+232,356,complesso lineare speciale,complesso lineare non speciale,yes,"The chords of a special complex meet a line. They join the pairs of the $g_6^1$ cut by the planes through this line, which is a limit of non-special ones. The argument is about the other complexes."
+233,362,della $J_q$,della $J_2$,yes,It is the case $q=2$ that has been proved here.
+234,362,alla $M_{q-1}$,alla $K_{q-1}$,yes,The image of the $g^{q-1}_{2p-2}$ was called $K_{q-1}$ in the same paragraph.
+235,363,sulla $M_{q-2}$,sulla $M_{q-1}$,yes,"The varieties are cut on $M_{q-1}$, as the paragraph before says."
+236,366,di genere $p_a=0$,di genere $p_g=0$,yes,The converse is about surfaces of geometric genus zero. With $p_a=0$ the conclusion $p_a=-p$ would contradict the assumption.
+237,368,${}^{(1)}$,${}^{(3)}$,yes,The note on Humbert is the third on the page.
+238,368,Journal del Math.,Journal de Math.,no,
+239,373,$|K|$,$(K)$,yes,"The curves $K$ form an irrational pencil, not a linear system."
+240,377,Hainart,Hainaut,no,
+241,377,$(t+1)(2\varrho-2)$,$(t-1)(2\varrho-2)$,yes,The general formula has the factor $t_i-1$. The value is 0 with either sign.
+242,378,$\frac{r(r-1)}{2}i-r+1$ … $+1$,$\frac{r(r-1)}{2}i+r$ …,yes,This is what $r\geq p_a+n-\pi+1$ gives with $n=r^2i$ and $\pi=r\varrho+\frac{r(r-1)}{2}i-r+1$.
+243,378,$|rC|$,$|r\bar{C}|$,yes,The same system has the bar two lines above.
+244,378,è quindi,e quindi,no,
+245,381,di dimensione $(2i-1)\pi-2i$,di dimensione $(2i-1)\pi-2i+1$,yes,"$(2i-1)\pi-2i$ is the dimension of the linear systems that make up $\{K^i\}$, and there are $\infty^1$ of them. For $i=2$, p. 382 has $3\pi-3$."
+246,382,memmeno,nemmeno,no,
+247,382,le ipotesi II e 1,le ipotesi II e I,yes,The hypotheses are called I and II.
+248,382,curva ellittica $D$,curva ellittica $D^*$,yes,The curve on $F^*$ is called $D^*$ from § 7 on; $D$ is the curve on $F$.
+249,383,delle serie,della serie,no,
+250,383,$|sK+s(K_1+\ldots)|$,$|sK^\pi+s(K_1+\ldots)|$,yes,"The curves are compared with the $\pi$-th adjoint, as in the next sentence and on p. 392."
+251,383,para-$s$-canoniche,para-$s\pi$-canoniche,yes,"$C$ is para-$\pi$-canonical, so $sC$ is para-$s\pi$-canonical (p. 392)."
+252,384,le curve ellittiche $K^*$,le curve $K^*$,yes,"The curves $K^*$ correspond to the curves $K$ and have, like them, the genus $\pi>1$. It is their pencil that is elliptic."
+253,386,$-2(K+K_1+\ldots+K_r)$,$-2(K_1+\ldots+K_r)$,yes,"What is taken away is the double of $K_1+\ldots+K_r$, as the next formula shows."
+254,387,semibicanonica,semiquadricanonica,yes,"The series $\bar{g}+g$ has the order $4\pi-4$, and on pp. 381 and 385 it is called semiquadricanonica."
+255,387,corrispondente $\bar g$,corrispondente $\bar{\bar g}$,yes,The curve $M$ is to cut out groups of the series $\bar{\bar g}=i\bar g$ just introduced.
+256,388,$K_{\pi-2}$,$K_{2\pi-2}$,yes,It is $K_{2\pi-2}$ earlier in the paragraph.
+257,388,inviluppo $a_u^2=0$,inviluppo $\alpha_u^2=0$,yes,"The invariant that follows, $a_\alpha^2$, is formed with $a$ and $\alpha$."
+258,389,$K_{\pi-2}$,$K_{2\pi-2}$,yes,The image of a $g^{\pi-2}_{2\pi-2}$ has the order $2\pi-2$.
+259,389,le nostre serie $g$,le nostre serie $\bar{g}$,yes,The variety consists of the series $\bar{g}$. There is only one canonical series $g$.
+260,390,$K_{\pi-2}$ in $S_\pi$,$K_{2\pi-2}$ in $S_{\pi-2}$,yes,"It is the image of a $\bar{g}=g^{\pi-2}_{2\pi-2}$, as on pp. 385 and 389."
+261,390,sivuole,si vuole,no,
+262,391,precdente,precedente,no,
+263,392,l'ipotesi II,l'ipotesi I,yes,"The paragraph supposes that hypothesis I fails, and goes over to $F^*$, where it holds (p. 384)."
+264,395,$n=6$,$m=6$,yes,The order of the curve is $m$; $n$ counts the projectivities.
+265,396,un cammino chiuso $\nu$,un cammino chiuso $\gamma$,yes,Further down the same path is called $\gamma$.
+266,397,t. XXX,t. LXXX,yes,The volume of 1920–21 is the eightieth.
+267,397,"$p_a=3$, $p_g=4$","$p_a=2$, $p_g=3$",yes,"A branch curve made up of four cubics and six generators gives $p_g=3$, and the irregularity is 1."
+268,397,un contratto tripunto,un contatto tripunto,no,
+269,399,differentielles,différentielles,no,
+270,400,su una $K$,su una $C$,yes,The group moves the points along its trajectories $C$; the curves $K$ are only constructed here.
+271,400,$13-12p_a-p^{(1)}$,$13+12p_a-p^{(1)}$,yes,As on p. 395. Only in this way does $p_a\geq-1$ follow.
+272,405,$(z-a)^{r_1}$,$(z-a_1)^{r_1}$,yes,It is the first of the values $a_i$.
+273,405,$2n-2\pi-2$,$2n+2\pi-2$,yes,As on p. 404.
+274,406,$k_s<s-1$,$k_s\leq s-1$,yes,$k_s=s-1-h_s$ with $0\leq h_s\leq s-1$.
+275,408,$\Sigma n(s-1)$,$\Sigma\frac{n}{s}(s-1)$,yes,Over a branch value lie $\frac{n}{s}$ points where $s$ sheets meet (pp. 404 and 410).
+276,408,$\geq1$,$\geq2$,yes,"The equation before, divided by $n$, gives 2, because $\pi\geq1$. The bound 1 is true, but too weak for the next step."
+277,408,$\geq1$,$\geq2$,yes,The same bound.
+278,408,$\leq t-1$,$\leq t-2$,yes,The same bound. For $t=3$ the next line needs $\Sigma\frac{1}{s}\leq1$.
+279,409,$s_1\geq3$,$s_1=3$,yes,The next case has $s_1\geq4$.
+280,411,$s=2$,$s_1=2$,yes,It is the first of the three numbers.
+281,411,$\Sigma\dfrac{s+11}{s}$,$\Sigma\left[\dfrac{s+11}{s}\right]$,yes,The general formula for $P_m$ has the greatest integer.
+282,411,$\leq24$,$\leq6t$,yes,"There are $t$ terms, and each is at most 6."
+283,411,$12t-47\geq12(t-4)+1$,$6t-23\geq6(t-4)+1$,yes,From the bound $6t$ of the line before.
+284,412,$s_1>4$,$s_1\geq4$,yes,"Otherwise $s_1=4$ would be left out, for example $(4,4,4)$."
+285,412,"curve ammettenti un gruppo $\infty^1$ … in se stesse, infine $K$",curve $K$,yes,"A line of type has got into the wrong place: „ammettenti … in se stesse“ belongs behind „superficie ellittiche“, and „infine“ in front of „la caratterizzazione“."
+286,414,che danno le coordinate,che hanno le coordinate,no,
+287,415,pluricanonice,pluricanoniche,no,
+288,415,di prima serie,di prima specie,yes,The product of two of these involutions of the second kind is a transformation of the first kind.
+289,416,$(x-b)$,$(z-b)$,yes,The other factors have $z$.
+290,418,i due punti $A$ e $B$,i due punti $a$ e $b$,yes,"The points on the quadruple line are $a$, $b$, $d$; $A$ and $B$ are the points of $K$ above $a$ and $b$."
+291,420,$\sqrt{(z-a)(z-b)^3\cdot\varphi}+\sqrt[4]{(z-a)(z-d)\cdot\psi}$,$\sqrt[4]{(z-a)(z-b)^3\cdot\varphi}+\sqrt{(z-a)(z-d)\cdot\psi}$,yes,"The exponent 3 belongs under the root of order 4, as the sentence before says. Only in this way is there no branch point at $z=\infty$."
+292,421,$\sqrt[2]{(z-a)(z-b)^3\cdot\varphi}+\sqrt[4]{(z-b)(z-d)\cdot\psi}$,$\sqrt[2]{(z-b)(z-d)\cdot\varphi}+\sqrt[4]{(z-a)(z-b)^3\cdot\psi}$,yes,"So on p. 419. The exponent 3 belongs under the root of order 4; as printed, there would be a branch point at $z=\infty$ as well."
+293,421,$\sqrt[2]{(z-a)(z-b)^3\cdot\varphi}$,$\sqrt[2]{(z-b)(z-d)\cdot\varphi}$,yes,The same exchange as in $\mathrm{II}_b$ just before.
+294,421,$\sqrt[4]{(z-b)(z-d)\cdot\psi}$,$\sqrt[4]{(z-a)(z-b)^3\cdot\psi}$,yes,The same exchange.
+295,421,$\sqrt[2]{(z-a)(z-b)^3\cdot\varphi}$ and $\sqrt[4]{(z-b)(z-d)\cdot\psi}$,$\sqrt[2]{(z-b)(z-d)\cdot\varphi}$ and $\sqrt[4]{(z-a)(z-b)^3\cdot\psi}$,yes,The same exchange.
+296,421,equinarmonico,equianarmonico,no,
+297,422,$\pi\omega=\pi$,$\tau\omega=\pi$,yes,"$\pi\omega$ is already in the same row, with the value $\omega_1$."
+298,424,curve ellittiche $C$,curve ellittiche $K$,yes,The moduli of §§ 17 and 18 are those of the curves $K$.
+299,425,curve $C$ … con $C$,curve $K$ … con $K$,yes,The same curves $K$ (see p. 422).
+300,425,$P_4=1$,$P_4=0$,yes,The formula of § 14 gives 0 when there are three multiple curves of multiplicity 3.
+301,425,$P_4=1$,$P_4=0$,yes,The formula of § 14 gives 0 for $III_b$ and for $III_c$.
+302,425,hyperellyptiques,hyperelliptiques,no,
+303,426,$\varphi_{2n-8}$ (twice),$\varphi_{2m-8}$,yes,"The surface has the order $m$, so its biadjoints have the order $2(m-4)$."
+304,430,teorema I),teorema 1),no,
+305,431,\textsc{Schwartz},\textsc{Schwarz},no,
+306,431,$\infty^1$ almeno,$\infty^2$ almeno,yes,A group of $\infty^1$ transformations cannot act transitively on the points of a surface.
+307,431,per ogni punto $P$ di $f$,per ogni punto $P$ di $F$,yes,The surface is $F$ throughout.
+308,432,birationelles,birationnelles,no,
+309,433,molteplicità $i$,molteplicità $h_i$,yes,The formulas below use $h_i$.
+310,435,eccezio. i,eccezioni,no,
+311,436,siano partiti,siamo partiti,no,
+312,436,la $F'$,la $F$,yes,"The statement concerns the surface $F$, as the end of the sentence shows."
+313,437,$\geq0$,$\geq p$,yes,The lower bound $p$ is the part that is clear at once; what remains to be shown is that it is not exceeded.
+314,437,sottogruppo $\infty^p$ del gruppo $\infty^q$,sottogruppo $\infty^q$ del gruppo $\infty^p$,yes,"$V_q$ lies in $V_p$, and in the next paragraph $\varGamma_q$ is a subgroup of $\varGamma_p$."
+315,438,"Cap. X, § 9","Cap. IX, § 9",yes,As on pp. 436 and 437.
+316,438,"Cap. V, § 28","Cap. V, § 8",yes,Severi's formula is in § 8.
+317,440,sopra $F$,sopra $\varPhi$,yes,"The curves $L$ lie on $\varPhi$, as the next sentence says."
+318,442,$8(\pi-1)$,$4(\pi-1)$,yes,For a pencil of genus 2 the term is $(2\cdot2-2)(2\pi-2)$. What follows from the equation is not affected.
+319,442,$(s-1)C_s$ … $sC_s=C$ … fascio $(C)$,$(s-1)K_s$ … $sK_s=K$ … fascio $(K)$,yes,"The canonical curves are made up of curves $K$, so their fixed parts come from the multiple curves of $(K)$."
+320,443,aventi,avente,no,
+321,444,iperellitiche,iperellittiche,no,
+322,448,per la \textit{b}),per la \textit{c}),yes,Proposition \textit{c}) excludes $p_a=0$ when the canonical curve has order zero.
+323,448,§ 7,§ 8,yes,The general theorem is proved in § 8 (p. 460).
+324,449,in una $V_q$,in una $V_{q-1}$,yes,The characteristic system is cut out on a variety $V_{q-1}$ of the system.
+325,449,$\Delta-4\geq$,$\Delta-4\leq$,yes,"The term left out is not negative, and only in this way does $p_a\geq-1$ follow."
+326,449,$12(p_a+1)-p^{(1)}\leq0$,$12(p_a+1)-p^{(1)}+1\geq0$,yes,"From the line before, with $\Delta\geq0$. It agrees with the case $p_a=-1$, $p^{(1)}=1$."
+327,449,per $p_a=1$,per $p_a=-1$,yes,It is the limiting case of $p_a\geq-1$.
+328,451,"Cap. XII, § 2","Cap. VII, § 2",yes,The book has eleven chapters. Pages 447 and 450 cite Chapter VII.
+329,451,a quale ordini,a quali ordini,no,
+330,451,L. V. Cap. III,L. VI. Cap. III,yes,Volume IV of the \emph{Lezioni} is Book VI.
+331,451,pag. 24,pag. 246,yes,§ 40 begins on p. 246 of volume IV.
+332,453,d ordine,d'ordine,no,
+333,454,del rimanente,dal rimanente,no,
+334,455,hyperellyptiques,hyperelliptiques,no,
+335,457,distinti,distinte,no,
+336,457,le superficie $B')$,le superficie $B'')$,yes,"The class $B'')$ consists of the finitely many families, as defined above."
+337,457,le superficie $B')$ … alle $B'')$,le superficie $B'')$ … alle $B')$,yes,By the definitions above it is the surfaces $B'')$ that always contain pencils of elliptic curves.
+338,459,pag. 463,pag. 461,yes,The remark (\emph{Notizia}) begins on p. 461.
+339,460,"Cap. X, § 4","Cap. XI, § 4",yes,This case was treated in § 4 of the present chapter.
+340,463,cap. IV,cap. VIII,yes,The bicanonical curves of the regular surfaces are treated in §§ 18 to 20 of Chapter VIII.
+341,463,"$P_4=0,1$","$P_6=0,1$",yes,"The seven types are told apart by $P_2$, $P_3$, $P_4$ and $P_6$."

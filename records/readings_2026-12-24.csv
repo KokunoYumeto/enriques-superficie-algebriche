@@ -1,0 +1,171 @@
+page,words_before,earlier_reading,present_reading,words_after
+11,iperpiani tangenti ad F che la tocchino,.,,pure ( virtualmente) in un
+19,sistema stesso non sia un fascio lineare,;,",",ovvero le sue curve siano composte
+23,trasformazione che muta la F nella \Phi,;,",",avente come sezioni iperpiane le C
+29,| D + C - K |,:,.,Tuttavia si può dare un concetto
+30,in corrispondenza biunivoca con quella da cui,siamo,siano,"partiti, se | C |"
+33,"molteplicità superiore, e se pur questa",risulti,resulti,la molteplicità effettiva del più ampio
+34,base sopra la retta; e si,trasformerà,traformerà,una conica in un punto assumendo
+37,procedimento di addizione della \omega ad un,sistema,sistena,| C | non ha mai
+37,+ \omega 2 +. + \omega,s,3,......
+43,"n, affatto priva di singolarità,",cosichè,cosicchè,le intersezioni complete di essa con
+45,x 3 \partial \varphi \partial x 3,-,,\partial f \partial x 3 [
+63,soddisfatta in ordine a due sistemi lineari,qualsiasi,qualsiansi,( privi di punti base)
+76,prese insieme ad una retta per O,;,",",debbono costituire curve aggiunte alle sezioni
+84,"2, \theta 3 che la incontrano",",",,ciascuna in un punto fuori dei
+85,che il piano tacnodale di O 1,",",,"passa per O, sicchè le"
+87,\theta di grado \nu = - 1,.,,( conservando il genere \varrho =
+88,doppio deve ritenersi come un punto base,,",",semplice per le curve d '
+90,,stema,sistema,r - plo di | C
+90,con la molteplicità 2 i - 2,"; ma,",", ma","con la molteplicità i, avendo"
+90,per le \psi 2 n - 8,;,",",
+104,"p, senza punti multipli, offre",nm,mn,- p + 1 condizioni lineari
+106,genere della curva composta nell'ipotesi,",",,che le sue parti non siano
+108,il genere superficiale della stessa F che,abbiamo,abbiano,"definito nel precedente capitolo, verrà"
+112,dalle superficie aggiunte per s abbastanza elevato,:,;,"questo sistema, che è l"
+112,1 - \delta ( L s),.,,Di qui si deduce che \delta
+121,di A. Cayley ( 1),.,,On the deficiency of certain surfaces
+126,è la dimensione di | C |,;,",",e perciò è certo irriducibile.
+128,ovvero un punto semplice della superficie),;,",",altrimenti si otterrebbero su F '
+136,"C. Segre, Courbes et surfaces",réglées,reglées,". Math. Annalen, 1"
+137,Castelnuovo - cui egli aveva comunicato il,risultato,resultato,- ha osservato la deficienza della
+153,L + C. Infatti Franchetta adduce,esempi,esempii,di curve sconnesse formate di s
+160,2 e quindi necessariamente p > 1,:,.,Se le parti variabili delle curve
+160,. Ora si indichino con n e,\pi,k,il grado e il genere di
+160,"una \theta, e valutiamo il carattere",additivo,addittivo,delle 2 K che esprime il
+164,a) il genere aritmetico di F,;,",",con p 1 e p 2
+168,con la L. Ciò posto avremo,:,,4 s + 4 ( \pi
+183,una seconda aggiunta \varphi m - 6,;,",",alla trasformata di essa dovrà sommarsi
+187,canonico su f e su F.,Ricordando,Ricordiamo,che si ottiene una curva canonica
+188,modo si sono ritrovate le formule che,danno,dànno,i caratteri di un piano multiplo
+190,I che ha 16 punti di,coincidenza,concidenza,", in corrispondenza alle 16"
+190,"- Severi, Mémoire sur les surfaces",hyperelliptiques,hyperellitpiques,". Acta Math., 1"
+195,"continuità senza mai coincidere, descrivendo linee",qualsiasi,qualsiansi,( chiuse o aperte) ed
+199,existence of algebraic functions of two variables,possessing,passessing,a given branch curve. Am
+208,n - 2 d - 3 k,;,",","segata sulla D 0, di"
+209,di diramazione D d'un certo,",",,"ordine n, dotate di un"
+212,1 = p + n - \pi,.,,( n = p ^ (
+218,^ ( 1) \geq 1),sussiste,sussite,anche per le superficie di genere
+220,staccamento di C da | C |,importa,imporrà,al più \pi - 1 +
+231,ultimo sistema aggiunto \lvert C ^ (,t,i,) \rvert di dimensione r t
+231,( t) \rvert di dimensione r,t,i,\ge 1. Supponiamo dapprima che
+231,".., \lvert C ^ (",t,i,) \rvert della serie anzidetta siano
+231,. Il sistema \lvert C ^ (,t,i,") \rvert, primo della serie"
+231,Se il sistema \lvert C ^ (,t,i,) \rvert è formato di curve
+231,invece il sistema \lvert C ^ (,t,i,) \rvert è di genere 1
+231,ipotesi che la sua dimensione sia r,t,i,"\ge 2, ovvero r t"
+231,"r t \ge 2, ovvero r",t,i,= 1. Se r t
+231,r t = 1. Se r,t,i,\ge 2 il sistema completo di
+231,di curve ellittiche \lvert C ^ (,t,i,") \rvert, che, per"
+231,"caratteristica completa, avrà il grado n",t = r t,i = r i,", e perciò conterrà dentro di"
+231,superficie è razionale. Se invece r,t,i,"= 1, il sistema \lvert"
+231,", il sistema \lvert C ^ (",t,i,- 1) \rvert che precede
+231,\rvert che precede \lvert C ^ (,t,i,) \rvert nella serie degli aggiunti
+232,di dimensione r,t,i,"- 1 \ge 2, perchè"
+232,che il sistema \lvert C ^ (,t,i,- 1) \rvert non è
+232,semplice: tutte le C ^ (,t,i,- 1) passanti per un
+232,di P sopra una C ^ (,t,i,- 1) variabile per P
+232,altrimenti descriverebbe una curva C ^ (,t,i,) o una componente di C
+232,o una componente di C ^ (,t,i,") di genere zero, contro"
+232,"regolare, il sistema C ^ (",t,i,- 1) aggiunto a C
+232,1) aggiunto a C ^ (,t,i,- 2) sarà un sistema
+232,"un sistema regolare, di dimensione p",t,i,"- 2 - 1, designando"
+232,"- 2 - 1, designando p",t,i,- 2 il genere di \lvert
+232,il genere di \lvert C ^ (,t,i,"- 2) \rvert, ed"
+232,Quindi il sistema \lvert C ^ (,t,i,- 1) \rvert sarà un
+233,dall'ipotesi \nu = 1 si,dedurrebbe,dedurebbe,che le L sono razionali)
+233,cui le C ^ h - 1,segnano,segano,le coppie di una g 2
+238,"isolate, cioè costituenti un sistema regolare",",",,"di dimensione r = 0,"
+243,riconosce in base al Cap. V,;,",",§ 7. Concludiamo pertanto che
+245,"loro multipli riuscirebbero equivalenti, ciò che",contradice,contraddice,al fatto che d ed e
+247,"\geq 0, irriducibile o riducibile purchè",connessa,connesssa,", appartiene ad un sistema lineare"
+253,passante per i 12 punti A,i,",","sommata ad uno di questi,"
+254,la dimensione di | C m |,risulterebbe,resulterebbe,inferiore di 1 al genere di
+258,p ^ ( 1) = 1,;,",",posseggono un fascio lineare di curve
+258,"invarianti, suscettibili di assumere valori interi",arbitrari,arbitrarii,", cioè: 1) il"
+259,"doppio, con una certa curva di",d'ramazione,diramazione,"D 2 n, su cui"
+262,genere p: punti 4 - pli,o,e,"punti [ 3, 3 ]"
+265,"898, Sulla classificazione delle",[,,superficie algebriche e particolarmente sulle superficie
+268,potrà ottenere un modello proiettivo della classe,",",,ricorrendo alle superficie bicanoniche o tricanoniche
+274,doppia di una superficie ( canonica),.,,"F 7, col metodo indicato"
+275,. Le curve C 7 si possono,caratterizzare,ccaratterizzare,come curve gobbe iperel
+276,genere 4 iperellittiche sono \infty ^ 2,8,6,e il possesso di un punto
+278,a chiedere se le dette F 6,costituiscano,costituicsano,"una particolarizzazione delle F 7,"
+287,"2 di genere 0, che sega",le,la,C 16 ( fuori di
+288,per superficie canoniche non normali F ',9,8,". Ammettiamo che, fra queste"
+288,8 + x + 5 F ',9,8,; fra queste ve ne sono
+288,identiche rispondenti a proiezioni di F 9,dallo,dello,S 4 da \infty ^ 4
+291,secondo un'altra superficie F ^,\alpha,x,", allora sulla F il sistema"
+291,- 5 che passano per F ^,\alpha,x,.
+292,una superficie composta F + F ^,\alpha,x,", sulla F le curve canoniche"
+292,r - 1 passanti per F ^,\alpha,x,. Le nozioni precedenti conducono a
+293,dimensioni a curve sezioni ellittiche sono classificate,nella,nelle,"nota di F. Enriques,"
+297,"con r < \pi), dovrebbe",appartenere,appartenenere,ad una serie g r -
+306,linearmente la F 3 + F ',2,3,con la sestica degenere costituita dal
+308,che spettano alla famiglia della superficie F,8,6,", con p = 0 e"
+309,che sia semplice per la curva K,3,2,"che vi passa, ecc."
+312,e quartica in S 4 è in,genere,generele,una superficie canonica di generi p
+314,spezzate come la sezione del piano \beta,;,",",e perciò - prese semplicemente -
+316,ipotesi 3) ( \pi = 3,;,",",n = 2). Ma
+319,estrazione di una \sqrt \alpha F 3,;,",",dove F 3 eguagliato a zero
+319,il sistema \lvert C 14 \rvert,-,,sega sopra una quartica piana C
+320,nostre F 4 ^ 2 dipendono da,.,,M = 24 + 3
+320,) + 12 = 15,;,",",si deduce che la famiglia delle
+322,punti base ( s = 0),;,",",ovvero con un altro punto base
+323,nel tipo più generale dove si assuma,",",,come curva di diramazione una C
+333,omologhi di G nelle potenze di una,trasformazione,trasfornazione,di prima specie T della varietà
+333,di prima specie T della varietà di,Jacobi,Iacobi,"V, relativa ad L."
+337,"una condizione almeno, e così avremo",",",,un fascio di L che non
+340,admettant des intégrales de différentielles totales de,première,prémière,espèce. Annales de Toulouse (
+340,"geometria dell'Università di Bologna,",a l'ora,allora,"tenuta dall'Enriques, allo"
+341,. Ma più precisamente Castelnuovo rilevava in,maniera,mamiera,esplicita questo concetto riferendosi alle superficie
+343,0) ( 1) H.,Poincaré,Poincarè,", Sur les courbes tracées sur"
+357,"= q) punti, G p",;,",",di una curva C di genere
+365,anche se costituita da una sola superficie,",",,d'ordine zero) interseca
+365,p g > 0. Se q,g,,"= 4, le superficie F"
+367,con C e C 0 due curve,qualsiasi,qualsiansi,di \ C \ - si
+372,,struzione,costruzione,", ne valuteremo i plurigeneri e"
+372,2 n.. e perciò formeranno,",",,una serie limitata; in altri
+374,"2, appartengono alla famiglia delle rigate",;,",",costituisce il risultato fondamentale della Memoria
+375,". Supponiamo, per semplicità, che",",",,| C ^ i | sia
+377,. La formula generale sopra scritta viene,pòrta,pôrta,", estendendo il ragionamento usato in"
+379,", \Delta < 0 che è in",contraddizione,contradizione,col lemma del nostro § 3
+382,"sono certo disequivalenti, e non sono",nemmeno,memmeno,"paraequivalenti, mentre 2 C e"
+387,ogni K in un gruppo della corrispondente,\bar,,"\bar g, e operando su"
+388,"S 3 \pi - 4, fissati",indipsndentemente,indipendentemente,dalla K 4 \pi - 4
+388,indipsndentemente dalla K 4 \pi - 4,:,;,ossia da una serie g 4
+388,2 = 0 e una quadrica inviluppo,\alpha,a,"u ^ 2 = 0,"
+389,in uno spazio di più dimensioni S,h,R,. Siccome due fra le m
+389,e linearmente definita dagli iperpiani di S,h,R,. Si deduce che la F
+391,le ipotesi II e I il ragionamento,precedente,precdente,può tuttavia ripetersi con qualche modificazione
+392,ad una K; designando con K,0,o,", K 1..."
+392,. + K r) + tK,0,o,"|, dove t = 0"
+396,di c e k. Sopra la,riemanniana,riemaniana,della l multipla si descriva un
+397,= 0 rappresenta un cilindro quadrico parallelo,al,ad,"f, che sega f ="
+398,", pag. 72).",;,",",e perciò debbono appartenere alla serie
+399,Leçons sur la théorie analytique des équations,différentielles,differentielles,". ( Paris, Hermann,"
+403,r i = h i \varrho i,.,,nella espressione di u appare il
+406,ottiene sottraendo il sistema lineare 2 c,;,",",costituito da due sezioni piane normali
+407,"s = s 1, s 2",;,",","...., s"
+411,. Ma nella Nota originale di Enriques,;,",",Sulla classificazione delle superficie algebriche ecc
+411,s 2 = s 3 = 5,;,",",si trova P 12 =
+420,z) = 0 e la loro,risultante,resultante,R ( uu ') =
+422,I = \varrho \varrho I = \tau,.,,\pi \omega = \omega 1 \omega
+425,1). Mémoire sur les surfaces,hyperelliptiques,hyperellyptiques,". Acta Mathem., t"
+436,"contro l'ipotesi, da cui",siamo,siano,"partiti, che avessero n trasformazioni"
+437,\infty ^ r di gruppi di punti,",",,"disequivalenti, sicchè si ha certo"
+437,"\infty ^ p - q, che",lascerà,lascierà,invariate le V p - q
+439,"), sicchè \varrho = p g",;,",",e oltre ( K) -
+441,L - diciamo L P e L,I,P,' - corrispondenti ai punti P
+442,delle K: quindi ( 1),.,,Cfr. l'osservazione al
+442,"( 1) = 1, si",avverrà,avvererà,"uno dei due casi seguenti,"
+444,Che le superficie,iperellittiche,iperellitiche,non siano in generale anche ellittiche
+444,( 1) = 1 è conseguenza,dalla,della,p a = - 1.
+445,all'ipotesi in cui si abbiano,sù,su,D dei punti fondamentali per la
+446,"di Picard in forma geometrica, deducendo",dirittamente,direttamente,l'esistenza del gruppo \infty
+455,. It. d. Scienze (,dotta,detta,"dei XL), 19"
+458,riescono regolari le superficie canoniche per p,g,a,"\geq 4, che si costruiscono"
+459,- 20 del Cap. VIII,",",,( 1) Considerazioni che si
+460,dalla condizione p a = - 1,.,,( congiunta a quelle che escludono
+461,) riferibili a rigate ( irrazionali),.,,2) ovvero superficie ellittiche o
+461,"della medesima F, e ricordiamo che",Noether,Nöether,ha rilevato come si possa costruire

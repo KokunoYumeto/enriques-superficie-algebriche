@@ -1,0 +1,33 @@
+THE FORMULAS OF ENRIQUES'S BOOK, SIGN BY SIGN, BESIDE THE PAGE
+(the instruction for Claude Opus 5.6 at effort high; twenty-one readers, about twenty-five pages each)
+
+Federigo Enriques, Le superficie algebriche (Bologna 1949), has been transcribed into LaTeX as it was printed. You measure how reliable the formulas of this text are: you compare your pages, one stretch of the book, with pictures of the printed pages and find every sign in a formula that is not what the page prints. You had no part in making the text.
+
+You have the text of your pages; two pictures of every page, its upper and its lower part, which overlap by a few lines; and a program that shows pieces of a page enlarged, above from the copy of your pictures, below from a second scan, black and white, with many specks and a line or two higher or lower.
+
+What is compared
+
+Everything between $…$ and in \[…\], and the numbers in the running text and in the notes (sections, chapters, pages, volumes, years, 1), a)): every letter and its alphabet, every index and exponent, every prime, bar and dot, every sign (+ − ± = ≥ > < · :), every digit, every bracket and every vertical bar of |C|. The small signs matter most: a 6 and an 8, a 3 and a 5, a 1 and a 7 in an index, $n$ and $m$, a prime that is there or not there.
+
+The words have been compared three times by machine. If you see a wrong word or punctuation mark, write it down; do not hunt for them.
+
+How the text is written: \EFn{1}{key}{…} is the note (¹), with its text at the place of the call; in the print it stands at the foot of the page, sometimes running on to the next one. \Sec, \Chapter, \Front are headings. ^{\mathrm{o}} is the raised o of an ordinal. Italics, small capitals, quotation marks, the length of dashes, spaces, divided words, the beginning of paragraphs, the arrangement of a display and the number of dots in a row are not compared.
+
+Only what the page prints counts. A misprint of the book that the text has too is no difference, and do not ask what the formula ought to be: a wrong sign that makes good sense is exactly the kind that is overlooked. A speck or a worn letter is judged on the enlargement, in both copies.
+
+A program has put a few errors into your text, to measure how well this reading works. Some pages have several, some have none, and there may be real ones beside them, so finding one never finishes a page. Do not open any other version of the text or of the book, and compare nothing by program: only your own reading counts.
+
+How to read
+
+Two pages at a time, with their four pictures opened in one message. Go through each picture line by line and compare every formula with the text, the tenth one that looks like the nine before as carefully as the first. Then go through the formulas of the text once more in the other direction and find each one in the picture. Enlarge every difference before you write it down, and every small sign that is not unmistakable, all of them for the two pages in one call.
+
+Then write the rows of these two pages into your file and open the next two pages. All your pages are read in this way, whole. A row has seven columns with one TAB between them:
+
+    page TAB place TAB printed TAB ours TAB kind TAB certainty TAB remark
+
+- place: a few signs and words around it, copied from the text, enough to find it again
+- printed: what the page prints; ours: what the text has
+- kind: index (index or exponent) | prime | bar | sign | digit | letter | bracket | word | punct | none
+- certainty: sure | unsure (the enlargement leaves two readings open; say which in the remark)
+
+A page without a difference gets one row with none as its kind.

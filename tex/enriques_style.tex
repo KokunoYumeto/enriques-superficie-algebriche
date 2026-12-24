@@ -1,0 +1,217 @@
+% Federigo Enriques, Le superficie algebriche (1949): layout, links and signs of the edition.
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[sc]{mathpazo}
+\AtBeginDocument{\DeclareFontShape{T1}{pplx}{b}{sc}{<->ssub*pplx/m/sc}{}}
+\usepackage{amsmath,amssymb,mathtools,amsthm}
+\usepackage{microtype}
+\usepackage[left=29mm,right=29mm,top=24mm,bottom=25mm,headheight=25pt,headsep=8mm]{geometry}
+\babelprovide[import]{italian}
+\usepackage{array,longtable,booktabs}
+\usepackage{ragged2e,enumitem,etoolbox,needspace}
+\usepackage{xurl}
+\usepackage{xcolor,graphicx}
+\usepackage{fancyhdr,titlesec}
+\usepackage[unicode,pdfencoding=auto,psdextra,hyperfootnotes=false,colorlinks=true]{hyperref}
+\usepackage{bookmark}
+\usepackage[user,abspage]{zref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% ---- colors
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+
+\urlstyle{same}
+\hypersetup{linkcolor=Sea,urlcolor=Sea,citecolor=Sea,hypertexnames=false,bookmarksopen=true,bookmarksopenlevel=0,pdfpagemode=UseOutlines,pdfdisplaydoctitle=true,pdfstartview=FitH,
+pdftitle={Federigo Enriques, Le superficie algebriche (1949). AI-transcribed Italian text with an AI translation into English and a commentary},
+pdfsubject={The Italian text of 1949, an English translation and a commentary. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Federigo Enriques}}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+
+% ---- paragraphs and formulas
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{0pt plus .35pt}
+\linespread{1.045}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\tolerance=1600
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=5000
+\allowdisplaybreaks[2]
+\AtBeginDocument{%
+\setlength{\abovedisplayskip}{9pt plus3pt minus3pt}\setlength{\belowdisplayskip}{9pt plus3pt minus3pt}%
+\setlength{\abovedisplayshortskip}{5pt plus2pt minus2pt}\setlength{\belowdisplayshortskip}{7pt plus2pt minus2pt}}
+\setlength{\LTpre}{4pt}\setlength{\LTpost}{7pt}\setlength{\tabcolsep}{4pt}
+\setlength{\footnotesep}{8pt}
+\setlist{nosep,leftmargin=2.4em}
+\interfootnotelinepenalty=150
+
+% ---- links. One numbering for the whole document: the number at the foot of a page is its number in the PDF.
+\AtBeginDocument{\renewcommand{\pagenumbering}[1]{}\let\cleardoublepage\clearpage}
+\AtBeginDocument{\lineskiplimit=0pt\normallineskiplimit=0pt\lineskip=2.6pt\normallineskip=2.6pt}          % a tall fraction inside a line keeps clear of the next line
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+
+% ---- the parts: orig (Italian), en (English), comm (commentary). \Entry{part}{n} starts the n-th entry of the contents page.
+\newcommand{\Here}{orig}
+\newcommand{\Other}{en}
+\newcommand{\CommentWord}{Commentary}
+\gdef\CurEntry{1}
+\newmarks\PgMarks          % the page of the print
+\newmarks\PlaceMarks       % the section
+\gdef\OpenAt{}\newcommand{\Opens}[1]{\gdef\OpenAt{#1}}          % the page of the print that begins with the title of a chapter
+\newcommand{\Entry}[2]{\clearpage\gdef\CurEntry{#2}\AtKey{#1-entry-#2}\marks\PgMarks{}\marks\PlaceMarks{entry-#2}}
+\newcommand{\OpenMark}{\ifx\OpenAt\@empty\else\def\TagLift{0pt}\PgTag{\OpenAt}\gdef\OpenAt{}\fi}
+\newcommand{\HeadMark}{\ifx\OpenAt\@empty\else\llap{\raisebox{12pt}[0pt][0pt]{\hypertarget{\Here-old:\OpenAt}{}\zref@labelbyprops{\Here-old:\OpenAt}{abspage}}\normalfont\sffamily\fontsize{8}{9}\selectfont\Go{\Other-old:\OpenAt}{\OpenAt}\kern9pt}\marks\PgMarks{\OpenAt}\gdef\OpenAt{}\fi}          % beside a heading
+\newcommand{\DepositPart}[5]{\clearpage\begingroup\markboth{}{}\setcounter{section}{0}\setcounter{footnote}{0}\setcounter{equation}{0}\setcounter{table}{0}\setcounter{chapter}{0}\gdef\CurEntry{1}%
+  \renewcommand{\Here}{#2}\renewcommand{\Other}{#3}\renewcommand{\CommentWord}{#4}\marks\PgMarks{}\marks\PlaceMarks{}\Drop{part-#2}{0}{#1}\input{#5}\clearpage\endgroup}
+\newcounter{DepositFloat}\renewcommand{\theHtable}{deposit.\arabic{DepositFloat}}
+\AtBeginEnvironment{longtable}{\stepcounter{DepositFloat}}\AtBeginEnvironment{table}{\stepcounter{DepositFloat}}
+
+% ---- head of the page. IT, EN and C lead to the same page of the print, or to the same section, in the other parts.
+\newcommand{\HereIs}[1]{\pdfstrcmp{\Here}{#1}=0 }
+\newcommand{\PartName}{\ifnum\HereIs{orig}Italian\else\ifnum\HereIs{en}English\else Commentary\fi\fi}
+\newcommand{\HeadMarks}{%
+  \edef\HPg{\firstmarks\PgMarks}\ifx\HPg\@empty\edef\HPg{\topmarks\PgMarks}\fi
+  \edef\HPl{\firstmarks\PlaceMarks}\ifx\HPl\@empty\edef\HPl{\topmarks\PlaceMarks}\fi
+  \ifx\HPl\@empty\edef\HPl{entry-\CurEntry}\fi}
+\newcommand{\PartLink}[2]{\ifnum\HereIs{#1}{\bfseries #2}\else
+  \ifnum\pdfstrcmp{#1}{comm}=0 \ifnum\CurEntry<4 \Go{part-comm}{#2}\else\Go{comm-\HPl}{#2}\fi
+  \else\ifnum\HereIs{comm}\Go{#1-\HPl}{#2}\else\ifx\HPg\@empty\Go{#1-entry-\CurEntry}{#2}\else\Go{#1-old:\HPg}{#2}\fi\fi\fi\fi}
+\newcommand{\ReadHeader}{\HeadMarks\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Enriques}\quad\PartName
+ \edef\HeadL{\leftmark}\edef\HeadR{\rightmark}\ifx\HeadL\@empty\else\enspace\textcolor{Hairline}{/}\enspace\nouppercase{\leftmark}\fi\ifx\HeadR\@empty\else, \rightmark\fi
+ \hfil\Go{contents}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\qquad\PartLink{orig}{IT}\enspace\PartLink{en}{EN}\enspace\PartLink{comm}{C}}}
+\newcommand{\GuideName}{Editorial appendix}
+\newcommand{\GuideHeader}{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Enriques}\quad\GuideName\hfil
+ \Go{contents}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\qquad\Go{part-orig}{IT}\enspace\Go{part-en}{EN}\enspace\Go{part-comm}{C}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\ReadHeader}
+\fancyfoot[C]{\normalfont\sffamily\small\color{Ink}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\headrule}{\vskip 3pt\Rule}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\ReadHeader}\fancyfoot[C]{\normalfont\sffamily\small\color{Ink}\thepage}\renewcommand{\headrule}{\vskip 3pt\Rule}}
+\fancypagestyle{guide}{\fancyhf{}\fancyhead[C]{\GuideHeader}\fancyfoot[C]{\normalfont\sffamily\small\color{Ink}\thepage}\renewcommand{\headrule}{\vskip 3pt\Rule}}
+\fancypagestyle{bare}{\fancyhf{}\renewcommand{\headrule}{}}
+
+% ---- \Pg{53}: here p. 53 of the print begins. The number in the left margin leads to the same page in the other language.
+\newcommand{\Pg}[1]{\ifhmode\def\TagLift{-9.5pt}\vadjust{\PgTag{#1}}\else\def\TagLift{4pt}\PgTag{#1}\nobreak\fi\ignorespaces}
+\newcommand{\PgTag}[1]{\vbox to0pt{\vskip\TagLift
+    \hbox to0pt{\hss\normalfont\sffamily\fontsize{8}{9}\selectfont\raisebox{10pt}[0pt][0pt]{\hypertarget{\Here-old:#1}{}\zref@labelbyprops{\Here-old:#1}{abspage}}\Go{\Other-old:#1}{#1}\kern9pt}\vss}\marks\PgMarks{#1}}
+\newcommand{\PgRow}[1]{\def\TagLift{12pt}\PgTag{#1}}          % between two lines of a formula
+
+% ---- headings. \SecLink leads to the section of the commentary.
+\newcommand{\AtRight}[1]{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill\mbox{#1}\parfillskip=0pt\finalhyphendemerits=0\relax}
+\newcommand{\SecLink}[1]{\AtRight{\normalfont\sffamily\scriptsize\Go{comm-#1}{\CommentWord}}}
+% \Chapter{entry}{number}{title}{title for the outline}; \Front{entry}{title}{title for the outline}, \Front* for a title that the print does not have
+\newcommand{\ChapterWord}{\ifnum\HereIs{orig}Capitolo\else Chapter\fi}
+\newcommand{\Chapter}[4]{\Entry{\Here}{#1}\bookmark[dest=\Here-entry-#1,level=1]{#2. #4}\markboth{\ChapterWord\ #2}{}\thispagestyle{plain}%
+  {\vspace*{9mm}\OpenMark\centering\interlinepenalty=10000 {\large\scshape\ChapterWord\ #2.\par}\vspace{6mm}{\Large\ifnum\HereIs{orig}\else\bfseries\fi #3\par}\vspace{7mm}\nobreak}\@afterindentfalse\@afterheading\ignorespaces}
+\newcommand{\Front}{\@ifstar{\FrontS{\normalsize}}{\FrontS{\Large}}}
+\newcommand{\FrontS}[4]{\Entry{\Here}{#2}\bookmark[dest=\Here-entry-#2,level=1]{#4}\markboth{#4}{}\thispagestyle{plain}{\vspace*{9mm}\OpenMark\centering#1 #3\par\vspace{7mm}\nobreak}\@afterindentfalse\@afterheading\ignorespaces}
+% \Sec{key}{number}{heading}{heading for the outline}
+\newcommand{\Sec}[4]{\par\Needspace{6\baselineskip}\addvspace{2.3ex plus 1ex minus .3ex}\markright{\S\,#2}\marks\PlaceMarks{#1}%
+  \noindent\HeadMark\AtKey{\Here-#1}\bookmark[dest=\Here-#1,level=2]{#2. #4}{\normalfont\large\bfseries\hangindent=1.7em\hangafter=1\interlinepenalty=10000 #2.\enspace#3\SecLink{#1}\par}\nobreak\vskip .8ex\@afterindentfalse\@afterheading\ignorespaces}
+\newcommand{\Keepline}[1]{\par\Needspace{5\baselineskip}\addvspace{1.2ex}{\centering #1\par}\nobreak\vskip .6ex\@afterheading}          % a centered line above its text
+
+% ---- the notes of the author, with the numbers of the print: \Note{number}{key}{text}. The number in the text and the one at the foot of the page lead to each other.
+\newcommand{\NoteNumber}[1]{(\textsuperscript{\normalfont\upshape#1})}
+\newcommand{\NoteSign}[2]{\mbox{\normalfont\upshape\Go{\Here-fn:#2}{\NoteNumber{#1}}}}
+\newcommand{\NoteFoot}[3]{\begingroup\let\@makefntext\NoteLayout\def\NoteHead{\Go{\Here-fm:#2}{\NoteNumber{#1}}}\footnotetext{\Hy@raisedlink{\hypertarget{\Here-fn:#2}{}}#3}\endgroup}
+\newcommand{\NoteLayout}[1]{\parindent 1.2em\noindent\hspace*{1.2em}\NoteHead\ #1}
+\newcommand{\Note}[3]{\unskip\nobreakspace\ifcsname fm@\Here @#2\endcsname\else\global\@namedef{fm@\Here @#2}{}\Hy@raisedlink{\hypertarget{\Here-fm:#2}{}}\fi\NoteSign{#1}{#2}\NoteFoot{#1}{#2}{#3}}
+% a note to a formula on a line of its own: its text stands in front of the formula, its number inside
+\newcommand{\NoteText}[3]{\NoteFoot{#1}{#2}{#3}}
+\newcommand{\NoteMark}[2]{\ifmmode\;\else\unskip\nobreakspace\fi\ifcsname fm@\Here @#2\endcsname\else\global\@namedef{fm@\Here @#2}{}\text{\Hy@raisedlink{\hypertarget{\Here-fm:#2}{}}}\fi\text{\NoteSign{#1}{#2}}}
+\newcommand{\NP}{\par}          % a new paragraph inside a note or inside a block of the source
+\newcommand{\Goon}[1]{\noindent\ignorespaces}   % after a display: the print goes on without a new paragraph
+
+% ---- the end of a proof (c. d. d., as was to be proved) at the right margin; the signature of a preface
+\newcommand{\Qed}[1]{{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil\mbox{\normalfont #1}\parfillskip=0pt\finalhyphendemerits=0\par}}
+\newcommand{\Signed}[2]{\par\nobreak\vskip 4pt\noindent\hfill\textsc{#1}\par\nobreak\noindent #2\par}
+\newcommand{\Dots}{\ensuremath{\mathinner{\ldotp\ldotp\ldotp\ldotp}}}          % four points, as in the print
+
+% ---- the language whose rules divide the words at the end of a line
+\newcommand{\Lang}[2]{{\ifcsname l@#1\endcsname\language\csname l@#1\endcsname\relax\lefthyphenmin=2\relax\righthyphenmin=2\relax\fi#2}}
+\newcommand{\Division}[1]{\ifcsname l@#1\endcsname\language\csname l@#1\endcsname\relax\lefthyphenmin=2\relax\righthyphenmin=2\relax\fi}
+
+% ---- misprints of the print. The circle in the text leads to the list, the list leads back to both texts.
+\newcommand{\Ring}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}
+\newcommand{\Sic}[1]{\mbox{\raisebox{14pt}[0pt][0pt]{\hypertarget{\Here-sic-#1}{}}\hyperlink{mis-#1}{\Ring}}}
+
+% ---- the commentary: place of a section in the book. \BookPages{key}{first page of the section}{English title}
+\newcommand{\BookPages}[3]{\par\nobreak\vskip-4pt\noindent\AtKey{comm-#1}\marks\PlaceMarks{#1}{\sffamily\footnotesize\color{Ink}#3\enspace\textcolor{Hairline}{/}\enspace\Go{orig-#1}{Italian p.~#2}\enspace\textcolor{Hairline}{/}\enspace\Go{en-#1}{English p.~#2}\par}\nobreak\vskip 6pt\@afterheading}
+\newcommand{\ChapterEnglish}[1]{\begin{center}\vspace*{-7mm}{\large\itshape #1\par}\end{center}\vspace{3mm}}
+\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\DeclareUnicodeCharacter{03C7}{\ensuremath{\chi}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+\setcounter{secnumdepth}{2}
+\titleformat{\chapter}[display]{\normalfont\filcenter}{\large\scshape Chapter \thechapter.}{7mm}{\Large\bfseries}
+\titleformat{name=\chapter,numberless}[display]{\normalfont\filcenter}{}{0pt}{\Large\bfseries}
+\titlespacing*{\chapter}{0pt}{12mm}{9mm}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection.}{.5em}{}
+\titleformat{name=\section,numberless}{\normalfont\Large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{3.4ex plus1.2ex minus.4ex}{1.5ex plus.3ex}
+\titleformat{\subsection}{\normalfont\bfseries\large}{\thesubsection.}{.5em}{}
+\titleformat{name=\subsection,numberless}{\normalfont\bfseries\large}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{2.4ex plus1ex minus.4ex}{.9ex plus.3ex}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter}{}}
+\renewcommand{\sectionmark}[1]{\markright{\S\,\thesection}}
+\renewcommand{\toclevel@chapter}{1}\renewcommand{\toclevel@section}{2}\renewcommand{\toclevel@subsection}{3}
+
+% ---- title page and contents
+\newcommand{\ReadingChoice}[3]{\par\vskip 8pt\noindent
+ \Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{21}{25}\selectfont #2}\kern 5pt\hbox{\large\color{Ink}#3}}\hfil\raisebox{10pt}{\large\sffamily PDF p.~\PageFor{#1}\enspace{\Large\(\longrightarrow\)}}}}\par\vskip 8pt\Rule}
+\newlength{\PageCol}\setlength{\PageCol}{13mm}\newlength{\CommCol}\setlength{\CommCol}{22mm}
+\newcommand{\CHead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}\hfil\makebox[\PageCol][r]{Italian}\makebox[\PageCol][r]{English}\makebox[\CommCol][r]{Commentary}}\par\vskip 5pt\Rule}
+% \CRow{entry}{number}{Italian title}{English title}{1 with commentary, 0 without}
+\newcommand{\CRow}[5]{\par\nointerlineskip\vskip 2.5pt\noindent\hbox to\linewidth{\vtop{\hsize=11mm\raggedright\noindent\sffamily\bfseries\strut\textcolor{Ochre}{#2}\par}%
+\parbox[t]{\dimexpr\linewidth-13mm-2\PageCol-\CommCol\relax}{\small\raggedright\Go{orig-entry-#1}{\strut#3}\par\vskip 1pt\Go{en-entry-#1}{\itshape\strut#4}}%
+\hfil\makebox[\PageCol][r]{\sffamily\small\Go{orig-entry-#1}{\PageFor{orig-entry-#1}}}\makebox[\PageCol][r]{\sffamily\small\Go{en-entry-#1}{\PageFor{en-entry-#1}}}\makebox[\CommCol][r]{\sffamily\small\ifnum#5=1 \Go{comm-entry-#1}{\PageFor{comm-entry-#1}}\fi}}\par\nointerlineskip\vskip 1.5pt\Rule}
+% the list of all sections: \SGroup{entry}{chapter}{English title}, \SRow{key}{number}{Italian heading}{English heading}
+\newcommand{\SHead}{\noindent\hbox to\linewidth{\sffamily\scriptsize\bfseries\color{Ink}\hspace{7.8mm}\makebox[.37\linewidth][l]{Italian}\hfil\makebox[.37\linewidth][l]{English}\hfil\makebox[8mm][r]{IT}\makebox[8.5mm][r]{EN}\makebox[9.5mm][r]{C}}\par}
+\newcommand{\SGroup}[3]{\par\addvspace{9pt}\Needspace{5\baselineskip}\noindent{\sffamily\small\bfseries\color{Ochre}#2}\par\nobreak\vskip 2pt\Rule\nobreak\vskip 2pt}
+\newcommand{\SRow}[4]{\noindent\hbox to\linewidth{\footnotesize\makebox[6mm][r]{\sffamily #2.}\hspace{1.8mm}\parbox[t]{.37\linewidth}{\raggedright\hyphenpenalty=5000\Go{orig-#1}{\strut\Division{italian}#3\strut}}\hfil\parbox[t]{.37\linewidth}{\raggedright\hyphenpenalty=5000\Go{en-#1}{\strut#4\strut}}\hfil
+ \makebox[8mm][r]{\sffamily\Go{orig-#1}{\PageFor{orig-#1}}}\makebox[8.5mm][r]{\sffamily\Go{en-#1}{\PageFor{en-#1}}}\makebox[9.5mm][r]{\sffamily\Go{comm-#1}{\PageFor{comm-#1}}}}\par\vskip 1.2pt}
+
+% ---- glossary and notation. \Term{Italian}{English}{page of the print}{key of the work}{short name}{place}
+\newcommand{\TermHead}{\noindent\hbox to\linewidth{\footnotesize\sffamily\bfseries\color{Ochre}\makebox[.335\linewidth][l]{Italian}\makebox[.325\linewidth][l]{English}\makebox[.06\linewidth][r]{Print}\hfil\makebox[.25\linewidth][l]{Reference}}\par\smallskip\Rule}
+\newcommand{\Term}[6]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 2pt\footnotesize
+ \parbox[t]{.318\linewidth}{\raggedright\hangindent=1em\hangafter=1\foreignlanguage{italian}{\Go{orig-old:#3}{\strut #1}}\strut}\hspace{.017\linewidth}%
+ \parbox[t]{.318\linewidth}{\raggedright\hangindent=1em\hangafter=1\Go{en-old:#3}{\strut #2}\strut}\hspace{.007\linewidth}%
+ \makebox[.06\linewidth][r]{\sffamily\strut #3}\hfill\parbox[t]{.25\linewidth}{\raggedright\scriptsize\strut\ifx\relax#4\relax #6\else\Go{work-#4}{#5}, #6\fi\strut}\vskip 2pt\end{minipage}\par\nointerlineskip\Rule\penalty0}
+\newcommand{\Work}[2]{\par\addvspace{2.5pt}\noindent\hangindent=1.2em\hangafter=1\AtKey{work-#1}#2\par}
+\newcommand{\Pp}[1]{\mbox{p.~#1\kern3.5pt{\scriptsize\Go{orig-old:#1}{IT}\kern2.5pt\Go{en-old:#1}{EN}}}}
+\newcommand{\Sym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #1}\hfill{\sffamily\footnotesize #2}\par\vskip 3pt #3\par\vskip 6pt\Rule\end{minipage}\par}
+% the list of misprints: \MisUnit{chapter}, \MisItem{number}{page of the print}{target in the English}{print}{meant}{reason}
+\newcommand{\MisUnit}[1]{\par\addvspace{10pt}\Needspace{4.6\baselineskip}\noindent{\sffamily\small\bfseries\color{Ochre}#1}\par\nobreak\vskip 2pt\Rule\nobreak\vskip 4pt}
+\newcommand{\MisCols}[5]{\noindent\parbox[t]{.045\linewidth}{\raggedright\small\sffamily\leavevmode\strut\textcolor{Ochre}{#1}}\hfill\parbox[t]{.05\linewidth}{\raggedright\small\sffamily\strut#2}\hfill\parbox[t]{.265\linewidth}{\raggedright\small\strut#3\strut}\hfill\parbox[t]{.265\linewidth}{\raggedright\small\strut#4\strut}\hfill\parbox[t]{.305\linewidth}{\raggedright\footnotesize\strut#5\strut}\par}
+\newcommand{\MisItem}[6]{\MisCols{\raisebox{12pt}[0pt][0pt]{\hypertarget{mis-#1}{}}#1}{\Go{orig-old:#2}{#2}}{\Go{orig-sic-#1}{\textcolor{Ink}{#4}}}{\Go{#3}{\textcolor{Ink}{#5}}}{#6}\vskip 3pt\goodbreak}
+\makeatother

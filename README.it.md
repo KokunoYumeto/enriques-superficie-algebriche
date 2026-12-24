@@ -17,7 +17,7 @@ ciascuno come testo stampato e come testo corretto, con i sorgenti LaTeX modific
 
 - **Come stampato:** il testo della stampa del 1949, con i suoi refusi e le sviste dell'autore. Nell'italiano i
   probabili refusi e le letture dubbie sono segnalati nel margine.
-- **Corretto:** 232 errori corretti: refusi della stampa e sviste dell'autore (lettere, indici, segni, numeri e
+- **Corretto:** 226 errori corretti: refusi della stampa e sviste dell'autore (lettere, indici, segni, numeri e
   rinvii sbagliati, sviste di calcolo), ciascuno con la modifica minima. Ogni correzione è elencata con la sua ragione
   in [`corrections_corretto.csv`](corrections_corretto.csv) (italiano) e in
   [`corrections_corrected_en.csv`](corrections_corrected_en.csv) (inglese). Le correzioni che riscriverebbero gli
@@ -40,6 +40,7 @@ ciascuno come testo stampato e come testo corretto, con i sorgenti LaTeX modific
   letture dubbie risolte, testo corretto) da Claude Opus 5.5 con effort max (Message Batches API). L'inglese è tradotto da IA (Claude Opus 5.5 con effort max (Message Batches API))
   dall'italiano come stampato. Un secondo modello (OpenAI gpt-6-astra con reasoning effort max (Responses API, Flex)) ha confrontato l'inglese con l'italiano; i problemi trovati sono stati valutati e corretti da Claude Opus 5.5 con effort max (Message Batches API).
 - **Versione del 22 dicembre 2026:** il glossario, la guida alla notazione e le formule nelle note al margine sono di Claude Opus 5.6 (Anthropic) con effort max.
+- **Versione del 24 dicembre 2026:** 71 letture corrette dopo un controllo dell’inchiostro sulla scansione, di Claude Opus 5.6 con effort high e max.
 
 Nessuna persona ha riletto l'edizione. Restano certamente degli errori: segnalateli con una issue, indicando la pagina.
 
@@ -47,10 +48,10 @@ Nessuna persona ha riletto l'edizione. Restano certamente degli errori: segnalat
 
 - I numeri delle pagine originali stanno nel margine interno; l'indice rinvia ad essi.
 - Note numerate nel margine esterno dell'edizione italiana:
-  - **Dubbio** (51): una lettura che la scansione non decide;
-  - **Stampa** (200): un probabile refuso o una svista della stampa del 1949. Il testo come stampato conserva
+  - **Dubbio** (44): una lettura che la scansione non decide;
+  - **Stampa** (199): un probabile refuso o una svista della stampa del 1949. Il testo come stampato conserva
     ciò che è stampato e la nota dà la lettura probabilmente voluta; nel testo corretto la nota dice **Corretto** dove
-    la correzione è stata fatta (179 note) e **Stampa** dove il testo resta come stampato (21).
+    la correzione è stata fatta (178 note) e **Stampa** dove il testo resta come stampato (21).
 
   Sostituendo `\shownotestrue` con `\shownotesfalse` nel preambolo si nascondono queste note. L'inglese non ha note
   nel margine.
@@ -63,10 +64,14 @@ Nessuna persona ha riletto l'edizione. Restano certamente degli errori: segnalat
 ## Che cosa è stato controllato
 
 - **L'intero libro,** confrontato pagina per pagina con le scansioni. Le revisioni hanno trovato altri 17 errori di
-  trascrizione, ora corretti, e hanno risolto 74 letture dubbie; ne restano aperte 51, con una nota *Dubbio*.
+  trascrizione, ora corretti, e hanno risolto 74 letture dubbie.
+- **Macchie e graffi** (dicembre 2026): alcuni programmi hanno misurato l’inchiostro accanto a ogni parola accentata, in 113.719 spazi fra due parole e in
+  1.095 formule con un apice, una sopralineatura o un punto; ciò che risaltava è stato guardato ingrandito. 71 letture sono cambiate: una macchia era stata
+  letta come trattino, virgola, accento o apice. Sono elencate in [`corrections_2026-12-24.csv`](corrections_2026-12-24.csv), 53 come sicure e 18 come
+  probabili, e sostituiscono ciò che `corrections.csv` dice di quei punti. Restano aperte 44 letture dubbie, con una nota *Dubbio*.
   Ogni modifica è registrata con la sua ragione in [`corrections.csv`](corrections.csv).
 - **L'inglese,** confrontato con l'italiano da uno script: ogni formula, ogni segno di pagina e ogni nota sono gli
-  stessi. Un secondo modello (OpenAI gpt-6-astra con reasoning effort max (Responses API, Flex)) l'ha confrontato tutto con l'italiano e ha trovato 17 problemi; sono stati tutti corretti, insieme ad altri 20 punti con lo stesso tipo di problema. Nell'inglese corretto valgono 174 delle 232 correzioni; le altre 58 sono sviste di ortografia o di concordanza italiane senza corrispondente in inglese.
+  stessi. Un secondo modello (OpenAI gpt-6-astra con reasoning effort max (Responses API, Flex)) l'ha confrontato tutto con l'italiano e ha trovato 17 problemi; sono stati tutti corretti, insieme ad altri 20 punti con lo stesso tipo di problema. Nell'inglese corretto valgono 170 delle 226 correzioni; le altre 56 sono sviste di ortografia o di concordanza italiane senza corrispondente in inglese.
 
 ## Diritti
 
@@ -83,7 +88,7 @@ detenete diritti su quest'opera e vi opponete alla sua pubblicazione qui, aprite
 
 [Sostieni questo lavoro](https://github.com/sponsors/KokunoYumeto)
 
-[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche.pdf
-[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_corretto.pdf
-[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_EN.pdf
-[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-22/enriques_superficie_algebriche_EN_corrected.pdf
+[it-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-24/enriques_superficie_algebriche.pdf
+[itc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-24/enriques_superficie_algebriche_corretto.pdf
+[en-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-24/enriques_superficie_algebriche_EN.pdf
+[enc-pdf]: https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-24/enriques_superficie_algebriche_EN_corrected.pdf

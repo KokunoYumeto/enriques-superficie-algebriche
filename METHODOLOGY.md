@@ -129,3 +129,22 @@ Claude Opus 5.6 (Anthropic) at effort max prepared this version.
   references to "Part 1" now name the chapter.
 - **One document.** The corrected Italian text, the corrected English translation and the commentary were set as one linked
   document for Hexagon ([2612.03254](https://hexagonmath.org/2612.03254)), with the authorization of Zanichelli, the publisher of the book.
+
+## 10. The version of 24 December 2026
+
+The scan has many specks and thin scratches, and the readings of November had taken some of them for print.
+
+- **A sample first.** Claude Opus 5.6 at effort high compared twelve pages, drawn at random, with the scan. 24 errors had been planted in them, and
+  all 24 were found. Signs, digits, indices, primes and bars had no error on these pages; five smaller ones were specks read as marks.
+- **Then the whole book.** Programs laid the text beside the words found on the scan and measured the ink: every accented word and every plain word with
+  ink above it (1,253 and 380), 113,719 of the 131,387 gaps between two words, all 946 formulas in the lines and 149 displayed ones that have a prime, a bar
+  or a dot in the edition. What stood out was looked at enlarged by Claude Opus 5.6 at effort high.
+- **The result: 71 readings,** 53 sure and 18 likely, in [`corrections_2026-12-24.csv`](corrections_2026-12-24.csv). Most are hyphens, commas and accents
+  that the print does not have. In formulas: p. 223 (|C'''| = |C''|), p. 148 (no bar over L, twice), pp. 113, 124, 239, 361, 367, 375, 418, the exponent in C^i on
+  pp. 372, 373 and 375, which had been read as t, and the index in K_o on pp. 386 and 390, which had been read as a zero. Claude Opus 5.6 at effort
+  max carried them into the four texts by script, with every place found exactly once.
+- **What this changes in the lists.** Eight corrections of the corrected Italian are gone, because the print is right there (pp. IX, 9, 87, 113, 124, 305, 385, 434).
+  Two misprints are new: p. 65 (Indroduzione) and p. 378 (a missing bar). Ten margin notes are withdrawn, three are reworded, two are new (22a and 192a).
+  The other notes keep their numbers.
+- **Not covered:** formulas in which the edition has no prime, bar or dot. A missing one, or one wrong letter for another, shows only in reading. Two spots stay
+  undecided on this scan: p. 445, note, *sù D*, and p. 437, *punti,*.

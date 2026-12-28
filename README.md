@@ -11,7 +11,7 @@ chapter, in one linked document. AI models transcribed the Italian, translated i
 of Zanichelli, the publisher of the book.
 
 The Italian stands first (PDF page 8), then come the English (page 344) and the commentary (page 673). The page numbers of the print stand in the margin and open the same page in the other language, and every section has a link to the commentary
-on it. The appendix has an Italian–English glossary with references to works in English (page 982), a guide to the notation (page 986), the misprints (page 991), and the sources and credits (page 1008).
+on it. The appendix has an Italian–English glossary with references to works in English (page 982), a guide to the notation (page 986), the misprints (page 991), and the sources and credits (page 1008). The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 ## New on 24 December 2026
 

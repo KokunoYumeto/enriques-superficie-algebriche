@@ -1,0 +1,134 @@
+number	original	English	page of the print	works in English, remarks
+1	aggiunta (curva)	adjoint curve	52	Baker V, p. 65
+2	aggiunta (superficie)	adjoint surface	67	Zariski, p. 64
+3	aggiunto (sistema)	adjoint system	49	Zariski, Ch. III, § 6, p. 60
+4	ampio, più ampio (sistema)	large, larger system	124	
+5	armonico (caso)	harmonic case	417	
+6	autoresidua (curva)	self-residual curve	275	
+7	base (punto)	base point	3	Zariski, p. 25
+8	biaggiunta (superficie)	biadjoint surface	89	
+9	bicanonica (curva)	bicanonical curve	60	Du Val, p. 204
+10	bigenere	bigenus	61	Zariski, p. 70
+11	birapporto	cross ratio	276	Baker V, p. 18
+12	birazionale (trasformazione)	birational transformation	3	Zariski, Ch. I, § 1, p. 1
+13	bisezione (di un sistema)	bisection (of a system)	283	
+14	canonica (serie)	canonical series	52	Baker V, p. 77
+15	canonica (superficie)	canonical surface	267	Du Val, p. 204 (canonical model)
+16	canonico (gruppo)	canonical group	53	Du Val, p. 204 (canonical set)
+17	canonico (sistema), canonica (curva)	canonical system, curve	50	Zariski, Ch. III, § 8, p. 66
+18	caratteri (di una curva, di un sistema)	characters	30	Baker VI, p. 225
+19	caratteristica (serie)	characteristic series	19	Zariski, pp. 27, 51
+20	classe (di una superficie)	class (of a surface)	174	Baker VI, p. 158
+21	coincidenza	coincidence	183	Baker VI, p. 7
+22	completa (serie)	complete series	40	Baker V, p. 65
+23	completo (sistema lineare)	complete linear system	25	Zariski, Ch. II, § 3, p. 29
+24	connessa (curva)	connected curve	151	Zariski, p. 36
+25	continuo (sistema)	continuous system	325	Zariski, Ch. V, § 1, p. 92
+26	cremoniana (trasformazione)	Cremona transformation	34	Zariski, p. 5
+27	critica apparente (curva)	apparent critical curve	193	
+28	cuspidale (punto)	cuspidal point, pinch-point	8	Zariski, p. 18
+29	cuspide	cusp	181	Baker V, p. 6
+30	deficienza	deficiency	134	Zariski, Ch. IV, § 3, p. 80
+31	determinante (di un fascio di curve ellittiche)	determinant	258	notation guide
+32	diramazione (curva di)	branch curve	22	Zariski, Ch. VIII, p. 207
+33	diramazione (punto di)	branch point	96	Du Val, p. 205
+34	direttrice	directrix	393	Du Val, p. 209
+35	disequivalenti (curve)	inequivalent curves	325	Catanese, p. 28
+36	doppia (curva)	double curve	2	Friedman and Leyenson, p. 30
+37	doppio (piano)	double plane	77	Du Val, p. 205
+38	doppio (punto)	double point	2	Baker VI, p. 185
+39	eccezionale (curva)	exceptional curve	4	Zariski, Ch. II, § 6, p. 36
+40	eccezionale di prima specie	exceptional of the first kind	34	Schütt and Shioda, p. 7
+41	effettivo (genere, grado)	effective genus, degree	19	Zariski, p. 27
+42	ellittica (superficie)	elliptic surface	397	Schütt and Shioda, p. 7
+43	equianarmonico (caso)	equianharmonic case	421	
+44	equivalenti (curve)	equivalent curves	24	Zariski, p. 30 (linear equivalence)
+45	falda	sheet	2	
+46	fascio irrazionale	irrational pencil	17	Zariski, p. 25
+47	fascio lineare	linear pencil	15	Zariski, p. 25
+48	fissa (parte, componente)	fixed part, fixed component	15	Baker VI, p. 220
+49	fondamentale (curva)	fundamental curve	34	Zariski, p. 64
+50	generatrice (di una rigata)	generator	9	Baker VI, p. 26
+51	genere geometrico	geometric genus	53	Zariski, p. 67
+52	genere lineare	linear genus	53	Du Val, p. 204
+53	genere numerico	arithmetic genus	108	Zariski, Ch. IV, § 1, p. 75
+54	genere superficiale	surface genus	53	Du Val, p. 208 (genus of the surface)
+55	generico	generic	2	Friedman and Leyenson, p. 1
+56	gobba (cubica)	twisted cubic	269	Friedman and Leyenson, p. 35
+57	gobba (curva)	space curve	7	Baker V, p. 34
+58	grado (di un sistema lineare)	degree (of a linear system)	19	Zariski, p. 27
+59	gruppo di punti	group of points	3	Baker VI, p. 1 (set of points)
+60	indice di specialità	index of speciality	102	Zariski, p. 78
+61	infinitamente vicino (punto)	infinitely near point	2	Zariski, p. 27
+62	integrale di prima specie	integral of the first kind	339	Baker VI, p. 46
+63	integrale doppio	double integral	62	Zariski, p. 156
+64	integrale semplice	simple integral	339	Zariski, Ch. VII, §§ 2–3, p. 157
+65	integrità (di una serie)	completeness	128	Zariski, Ch. V, § 3, p. 98
+66	intorno del primo ordine	neighborhood of the first order	23	
+67	invariante di Zeuthen-Segre	Zeuthen-Segre invariant	167	Zariski, p. 69
+68	involutoria (trasformazione)	involutory transformation	357	Baker VI, p. 101 (involutory correspondence)
+69	involuzione	involution	3	Kleiman, Bertini, p. 6
+70	iperellittica (superficie)	hyperelliptic surface	190	Baker VI, p. 227
+71	iperpiana (sezione)	hyperplane section	11	Reid, p. 4
+72	irregolare (superficie)	irregular surface	120	Zariski, p. 75
+73	irregolarità	irregularity	113	Zariski, p. 76
+74	irriducibile	irreducible	19	Zariski, p. 26
+75	Jacobi (varietà di)	Jacobian variety	336	Catanese, p. 8
+76	jacobiana (curva, di una rete)	Jacobian curve (of a net)	41	Zariski, p. 65
+77	jacobiano (gruppo, di una serie)	Jacobian group (of a series)	168	Baker VI, p. 8 (Jacobian set)
+78	jacobiano (sistema)	Jacobian system	42	Zariski, p. 65
+79	lineare (serie)	linear series	19	Baker V, p. 2
+80	lineare (sistema)	linear system	18	Zariski, Ch. II, § 1, p. 24
+81	moduli	moduli	204	Zariski, Ch. V, § 8, p. 113
+82	modulo (di una curva ellittica)	modulus	394	Baker V, p. 13
+83	monodromia (gruppo di)	monodromy group	214	
+84	multiplo (piano)	multiple plane	181	Zariski, Ch. VIII, p. 207
+85	neutra (coppia di punti)	neutral pair	67	Baker V, p. 25 (neutral set)
+86	nodo	node	8	Baker V, p. 6
+87	normale (superficie)	normal surface	25	Zariski, p. 36
+88	omografia	homography	20	Baker VI, p. 101 (homographic transformation)
+89	omologia armonica	harmonic homology	314	
+90	ordine (di una curva, di una superficie)	order	1	Baker VI, p. 26
+91	ordine zero (curva d’)	curve of order zero	60	notation guide
+92	oscnodo	oscnode	76	
+93	paracanonico (sistema)	paracanonical system	354	Catanese, p. 31
+94	paraequivalenti (curve)	para-equivalent curves	382	
+95	parte variabile (di un sistema)	variable part (of a system)	158	Du Val, p. 206
+96	permutabili (trasformazioni)	commuting transformations	357	
+97	pluricanonica (curva)	pluricanonical curve	60	Zariski, Ch. III, § 9, p. 70
+98	plurigenere	plurigenus	62	Zariski, p. 70 (plurigenera)
+99	postulazione	postulation	102	Zariski, p. 51
+100	proprio, improprio (punto multiplo)	proper, improper multiple point	68	Zariski, p. 20
+101	prossimo (punto)	proximate point	39	Zariski, p. 9
+102	quadrigenere	quadrigenus	406	
+103	razionale (superficie)	rational surface	26	Reid, p. 58
+104	regolare (sistema)	regular system	126	Zariski, p. 51
+105	regolare (superficie)	regular surface	113	Zariski, p. 75
+106	residua (curva)	residual curve	35	Zariski, p. 32
+107	resto (teorema del)	residue theorem	26	Zariski, Ch. III, § 7, p. 66
+108	rete	net	20	Kleiman, Bertini, p. 11
+109	riferibile (ad una rigata)	birationally equivalent (to a ruled surface)	185	Baker VI, p. 145
+110	rigata, superficie rigata	ruled surface	70	Zariski, Ch. IV, § 4, p. 83
+111	satellite (punto)	satellite point	38	Zariski, p. 8
+112	scaricamento	unloading	85	Zariski, p. 28 (discharge)
+113	sciogliere (una singolarità)	to resolve (a singularity)	5	Friedman and Leyenson, p. 4 (resolution)
+114	segare (una serie)	to cut out (a series)	19	Kleiman, Bertini, p. 17
+115	semplice (sistema)	simple system	23	notation guide
+116	sestigenere	sextigenus	230	
+117	somma, differenza (di sistemi)	sum, difference (of systems)	26	Zariski, p. 31
+118	sostituzione (dei rami)	permutation (of the branches)	192	
+119	sovrabbondante, sovrabbondanza	superabundant, superabundance	133	Zariski, p. 51
+120	speciale (serie)	special series	118	Baker V, p. 78
+121	spezzata (curva)	reducible curve	27	Zariski, p. 26
+122	staccare	to split off	43	
+123	stella (di piani)	star (of planes)	20	Baker VI, p. 60 (star of primes)
+124	subaggiunta (curva, superficie)	subadjoint curve, surface	74	Zariski, Ch. III, § 3, p. 53
+125	superlineare (ramo)	superlinear branch	37	
+126	tacnodo	tacnode	2	Baker VI, p. 220
+127	trasformazione in sè stessa	transformation into itself	245	Baker VI, p. 147
+128	trigenere	trigenus	223	
+129	triplo (punto)	triple point	6	Friedman and Leyenson, p. 31
+130	varietà abeliana	abelian variety	328	Zariski, p. 104
+131	varietà di Picard	Picard variety	328	Kleiman, Picard, p. 9
+132	virtuale (curva)	virtual curve	30	Zariski, p. 44
+133	virtuali (caratteri)	virtual characters	31	Zariski, Ch. II, § 5, p. 34

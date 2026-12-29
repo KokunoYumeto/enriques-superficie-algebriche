@@ -13,6 +13,8 @@ of Zanichelli, the publisher of the book.
 The Italian stands first (PDF page 8), then come the English (page 344) and the commentary (page 673). The page numbers of the print stand in the margin and open the same page in the other language, and every section has a link to the commentary
 on it. The appendix has an Italian–English glossary with references to works in English (page 982), a guide to the notation (page 986), the misprints (page 991), and the sources and credits (page 1008). The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the Italian words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/italian.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
+
 ## New on 24 December 2026
 
 - **The English.** The first version was accurate, but often stiff. The running text and the notes were translated again from the Italian, so that Enriques and Castelnuovo are heard in their own voices.

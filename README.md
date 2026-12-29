@@ -10,6 +10,8 @@ chapter, in one linked document. AI models transcribed the Italian, translated i
 **Reader, 24 December 2026:** [PDF](pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf) (1,009 pages) · [LaTeX source](tex/). The edition is also [2612.03254 on Hexagon](https://hexagonmath.org/2612.03254), with the authorization
 of Zanichelli, the publisher of the book.
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Enriques_Algebraic_Surfaces_original_and_English.epub) (EPUB, 2.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 The Italian stands first (PDF page 8), then come the English (page 344) and the commentary (page 673). The page numbers of the print stand in the margin and open the same page in the other language, and every section has a link to the commentary
 on it. The appendix has an Italian–English glossary with references to works in English (page 982), a guide to the notation (page 986), the misprints (page 991), and the sources and credits (page 1008). The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 

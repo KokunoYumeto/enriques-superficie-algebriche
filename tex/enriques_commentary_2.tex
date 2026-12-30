@@ -1738,6 +1738,13 @@ so the original deformation has a second-order smoothing term unless an addition
 
 The desired tower \(C_1,C_2,\ldots\) on p.~332 must consist of \textbf{compatible} lifts through all infinitesimal thickenings. Constructing a second-order neighbor for some choice at each stage does not by itself establish compatibility, unobstructedness, convergence, or algebraization. A convergent analytic Lie flow does integrate a tangent vector on an already constructed smooth abelian variety. It cannot establish the smoothness and existence of that variety by assuming the group on which it is to flow.
 
+The idea of p.~333 itself, that one may operate with infinitely near curves by adding and subtracting them, is sound for divisor classes in characteristic zero. Mumford (2011, pp.~254--255) shows this as follows. A class infinitely near zero in the first order is given by a cocycle \(1+tf_{\alpha\beta}\) with \(t^2=0\). Add it to itself \(n\) times, with \(n\) independent parameters \(t_1,\ldots,t_n\) of square zero, and put \(s=t_1+\cdots+t_n\). Since \(s^k\) is \(k!\) times the \(k\)-th elementary symmetric function of the \(t_i\), the sum is
+\[
+\prod_{i=1}^{n}(1+t_if_{\alpha\beta})=\sum_{k=0}^{n}\frac{s^k}{k!}\,f_{\alpha\beta}^{\,k},
+\qquad s^{n+1}=0,
+\]
+a truncated exponential. It depends on \(s\) alone, so it is a class in the neighborhood of order \(n\), and the classes obtained for different \(n\) are compatible with one another. The division by \(k!\) is the place where characteristic zero enters. What this does not give is the step from the infinitesimal classes to an algebraic family of curves; for that one now uses the existence of the Picard scheme or of the Hilbert scheme.
+
 \subsection{The branched-cover construction, pp.~333--335}\label{cp2-ix-5-2}
 
 Projecting a suitably embedded curve to a line gives the familiar branch count
@@ -1770,7 +1777,7 @@ not \(P-M\). The text alternates between referring to the removed group and coun
 
 \subsection{Independence, nodal auxiliary curves, and descent}\label{cp2-ix-5-4}
 
-The assertion that speciality of \(G\) and of its infinitesimally adjacent \(G_1\) imposes two independent conditions requires a transversality statement. Two nearby equations may have the same differential; first-order adjacency is precisely a situation in which their dependence needs analysis. Dimension subtraction alone is insufficient. If the auxiliary curve degenerates to a nodal curve, one must work with its arithmetic genus and dualizing sheaf, or normalize and impose the appropriate gluing condition at the two preimages of the node. These requirements cannot be replaced by counting free points on the normalization.
+The assertion that speciality of \(G\) and of its infinitesimally adjacent \(G_1\) imposes two independent conditions requires a transversality statement. Two nearby equations may have the same differential; first-order adjacency is precisely a situation in which their dependence needs analysis. Dimension subtraction alone is insufficient. If the auxiliary curve degenerates to a nodal curve, one must work with its arithmetic genus and dualizing sheaf, or normalize and impose the appropriate gluing condition at the two preimages of the node. These requirements cannot be replaced by counting free points on the normalization. Mumford (2011, pp.~258--260) translates the version of this argument that Enriques had published in 1936, with a pencil of auxiliary curves, and names as its open point that the group may be special on some curves of the pencil. In the book Enriques meets this on pp.~336--337 by a count: speciality of \(G\) and \(G_1\) imposes two conditions, and the pencil has only one parameter. Mumford (p.~259) finds that this does not show why a general pencil avoids the special groups. What the count needs is that the two conditions are independent, which is the transversality statement asked for above.
 
 The pencils \(C_0+D_0+\lambda E\) appearing on p.~337 usually have irreducible general members. Their infinitesimal splitting does not provide an actual factorization of the pencil. Finally, \S~5 acknowledges possible exchange of the two components under monodromy. To obtain a well-defined algebraic locus \(G''\), one must establish descent through that monodromy, independence from the auxiliary \(D\), constant degree, and compatibility with the proposed iteration. These are not supplied.
 
@@ -3725,6 +3732,8 @@ The list has the modern and the older works cited in Chapters~VII--XI. Where an 
 \item Miyaoka, Y. (1977). On the Chern numbers of surfaces of general type. \emph{Inventiones Mathematicae, 42}, 225--237. \href{https://doi.org/10.1007/BF01389789}{doi:\nolinkurl{10.1007/BF01389789}}.
 
 \item Mumford, D. (1966). \emph{Lectures on curves on an algebraic surface}, with a section by G.~M. Bergman (Annals of Mathematics Studies, No.~59). Princeton University Press. For the Severi--Zappa example, see the account in Kleiman (2005), Remark~5.18.
+
+\item Mumford, D. (2011). Intuition and rigor and Enriques's quest. \emph{Notices of the American Mathematical Society, 58}, 250--260. \href{https://www.dam.brown.edu/people/mumford/beyond/papers/2011a--Enriques-AMS.pdf}{Author's copy}. With an English translation of a large part of Enriques's paper of 1936 and of the editors' note on p.~333 of the book.
 
 \item Noether, M. (1870, as cited). [Work on the independence of the invariants of a surface; title and journal not given]. Cited by Enriques, p.~267.
 

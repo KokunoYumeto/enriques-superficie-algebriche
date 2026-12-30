@@ -7,11 +7,13 @@ commento a ogni capitolo, in un solo documento collegato. Modelli di IA hanno tr
 
 **Maxim Leyenson ha digitalizzato il libro** e ci ha dato la scansione quando lo cercavamo ([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)). Senza di essa questa edizione non esisterebbe.
 
-**Edizione del 24 dicembre 2026:** [PDF](pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf) (1.009 pagine) · [sorgente LaTeX](tex/). L'edizione è anche su Hexagon, [2612.03254](https://hexagonmath.org/2612.03254), con
+**Edizione del 24 dicembre 2026, corretta il 30 dicembre:** [PDF](pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf) (1.011 pagine) · [sorgente LaTeX](tex/). L'edizione è anche su Hexagon, [2612.03254](https://hexagonmath.org/2612.03254), con
 l'autorizzazione di Zanichelli, l'editore del libro.
 
 Prima viene l'italiano (pagina 8 del PDF), poi l'inglese (pagina 344) e il commento, in inglese (pagina 673). I numeri delle pagine della stampa stanno nel margine e aprono la stessa pagina nell'altra lingua; ogni paragrafo ha un rinvio al suo
-commento. In appendice si trovano un glossario italiano–inglese con rinvii a opere in inglese (pagina 982), una guida alla notazione (pagina 986), i refusi della stampa (pagina 991), le fonti e i crediti (pagina 1008).
+commento. In appendice si trovano un glossario italiano–inglese con rinvii a opere in inglese (pagina 983), una guida alla notazione (pagina 987), i refusi della stampa (pagina 992), le fonti e i crediti (pagina 1009).
+
+**Lavori precedenti.** Il 29 e il 30 dicembre 2026 non abbiamo trovato nessuna traduzione inglese del libro. [David Mumford](https://www.dam.brown.edu/people/mumford/beyond/papers/2011a--Enriques-AMS.pdf) e, nello stesso fascicolo delle *Notices of the American Mathematical Society* (febbraio 2011), [Donald Babbitt e Judith Goodstein](https://authors.library.caltech.edu/records/qb2r0-x6a58) trattano del capitolo IX e traducono la nota a p. 333. La nostra traduzione è stata confrontata con le loro, e il commento al capitolo IX, § 5 si serve dell'articolo di Mumford.
 
 ## Novità del 24 dicembre 2026
 

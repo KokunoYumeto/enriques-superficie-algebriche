@@ -7,13 +7,15 @@ chapter, in one linked document. AI models transcribed the Italian, translated i
 
 **Maxim Leyenson scanned the book** and gave us the scan when we were looking for it ([issue #264](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/264)). Without it this edition would not exist.
 
-**Reader, 24 December 2026:** [PDF](pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf) (1,009 pages) · [LaTeX source](tex/). The edition is also [2612.03254 on Hexagon](https://hexagonmath.org/2612.03254), with the authorization
+**Reader, 24 December 2026, corrected on 30 December:** [PDF](pdf/Enriques_Le_superficie_algebriche_Italian_English_Commentary.pdf) (1,011 pages) · [LaTeX source](tex/). The edition is also [2612.03254 on Hexagon](https://hexagonmath.org/2612.03254), with the authorization
 of Zanichelli, the publisher of the book.
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Enriques_Algebraic_Surfaces_original_and_English.epub) (EPUB, 2.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 The Italian stands first (PDF page 8), then come the English (page 344) and the commentary (page 673). The page numbers of the print stand in the margin and open the same page in the other language, and every section has a link to the commentary
-on it. The appendix has an Italian–English glossary with references to works in English (page 982), a guide to the notation (page 986), the misprints (page 991), and the sources and credits (page 1008). The glossary is also here as a table: [glossary.tsv](glossary.tsv).
+on it. The appendix has an Italian–English glossary with references to works in English (page 983), a guide to the notation (page 987), the misprints (page 992), and the sources and credits (page 1009). The glossary is also here as a table: [glossary.tsv](glossary.tsv).
+
+**Earlier work.** No English translation of the book was found on 29 and 30 December 2026. [David Mumford](https://www.dam.brown.edu/people/mumford/beyond/papers/2011a--Enriques-AMS.pdf) and, in the same issue of the *Notices of the American Mathematical Society* (February 2011), [Donald Babbitt and Judith Goodstein](https://authors.library.caltech.edu/records/qb2r0-x6a58) discuss Chapter IX and translate the note on p. 333. Ours was compared with both, and the commentary on Chapter IX, § 5 uses Mumford's paper.
 
 **The words, side by side.** The glossary of this book is not a list for it alone: [the Italian words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/italian.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
 

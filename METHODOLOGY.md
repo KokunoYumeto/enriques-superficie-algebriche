@@ -170,7 +170,7 @@ cost, are in [`how_it_was_made.yaml`](how_it_was_made.yaml).
   so. The text now has what is printed.
 - **The paragraphs.** A program that had tidied the LaTeX had swallowed 199 breaks between paragraphs. They were found again by measuring the indents
   of the lines on both scans.
-- **One Italian text.** The text gives the book as printed. 341 misprints and slips with one right reading are marked with a small circle and listed
+- **One Italian text.** The text gives the book as printed. 344 misprints and slips with one right reading are marked with a small circle and listed
   with the reasons; each was looked up in the second scan. What the older corrected text had changed beyond that is taken back. Errors of the author
   that run through an argument stay as they are, and the commentary speaks of them.
 - **The English.** GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text and the notes again from the Italian, over the Batch API:
@@ -180,7 +180,7 @@ cost, are in [`how_it_was_made.yaml`](how_it_was_made.yaml).
 - **The reading of the English.** Nine readers (Claude Opus 5.6 at effort high) read all of it beside the Italian. In 11 places the meaning had
   shifted, and 66 further places were improved. Of 68 changes of meaning hidden in the text they found 66. Programs compared all formulas, numbers
   and notes of the two languages.
-- **The translator's remarks.** The model had been asked to note what looked wrong in the original. 42 of the 341 misprints come from its remarks.
+- **The translator's remarks.** The model had been asked to note what looked wrong in the original. 42 of the 344 misprints come from its remarks.
 - **The commentary.** §§ 7 and 18 of Chapter VIII are new, and so are most of §§ 2, 3, 6 and 8 of that chapter and the end of § 17 of Chapter X. For
   the surfaces of Chapter VIII they use papers of Horikawa from 1973, 1978 and 1979, which settle what the book leaves open. Another instance (effort
   high) calculated these parts again and found the 8 mistakes that had been hidden in them. Remarks of ours that found fault with the print where it is

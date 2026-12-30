@@ -24,7 +24,7 @@ on it. The appendix has an Italian–English glossary with references to works i
 - **The missing pages.** Pages 284 and 285 and a part of page 186, which the first scan does not have, are added. They were read in the scan that the [Edizione Nazionale delle Opere di Federigo Enriques](https://www.federigoenriques.org/) has put
   online for study and research. It was also our second copy for the whole book, and we thank the national edition for it.
 - **The Italian** was compared with both scans, page by page. In about 200 places a letter, a sign or a punctuation mark of ours was not that of the print, and is corrected.
-- **One Italian text in place of two.** It gives the book as printed. A small circle marks each of the 341 misprints and slips that were noticed: the English has the reading that is meant, and a list gives the reasons, in the appendix and in
+- **One Italian text in place of two.** It gives the book as printed. A small circle marks each of the 344 misprints and slips that were noticed: the English has the reading that is meant, and a list gives the reasons, in the appendix and in
   [`misprints.csv`](misprints.csv). The Italian with these readings put in is [`tex/enriques_original_corrected.tex`](tex/enriques_original_corrected.tex).
 - **The commentary** is now a part of the edition. §§ 7 and 18 of Chapter VIII are new, other passages are corrected, and some remarks that found fault with the print where it is right are gone.
   [What changed](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/blob/main/CHANGES_2026-12-24.md)

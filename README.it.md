@@ -20,7 +20,7 @@ commento. In appendice si trovano un glossario italiano–inglese con rinvii a o
 - **Le pagine mancanti.** Sono state aggiunte le pagine 284 e 285 e una parte di pagina 186, che mancano nella prima scansione. Le abbiamo lette nella scansione che l'[Edizione Nazionale delle Opere di Federigo
   Enriques](https://www.federigoenriques.org/) ha messo in rete per lo studio e la ricerca. Essa ci è servita anche come seconda copia per tutto il libro, e ne ringraziamo l'Edizione Nazionale.
 - **L'italiano** è stato confrontato pagina per pagina con le due scansioni. In circa 200 punti una nostra lettera, un segno o un'interpunzione non era quella della stampa, ed è stata corretta.
-- **Un solo testo italiano invece di due.** Esso dà il libro come fu stampato. Un cerchietto segna ciascuno dei 341 refusi e sviste che sono stati notati: l'inglese ha la lettura che si intende, e un elenco dà le ragioni, in appendice e in
+- **Un solo testo italiano invece di due.** Esso dà il libro come fu stampato. Un cerchietto segna ciascuno dei 344 refusi e sviste che sono stati notati: l'inglese ha la lettura che si intende, e un elenco dà le ragioni, in appendice e in
   [`misprints.csv`](misprints.csv) (in inglese). L'italiano con queste letture già inserite è [`tex/enriques_original_corrected.tex`](tex/enriques_original_corrected.tex).
 - **Il commento** fa ora parte dell'edizione. I §§ 7 e 18 del capitolo VIII sono nuovi, altri passi sono corretti, e sono state tolte alcune osservazioni che davano torto alla stampa dove essa ha ragione.
   [Che cosa è cambiato](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/blob/main/CHANGES_2026-12-24.md) (in inglese)

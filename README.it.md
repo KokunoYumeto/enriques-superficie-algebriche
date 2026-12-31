@@ -68,7 +68,7 @@ il LaTeX nello [stato del repository prima di questa edizione](https://github.co
 
 ## Diritti
 
-L'opera originale è di pubblico dominio nell'Unione europea: Federigo Enriques è morto nel 1946 e Guido Castelnuovo, autore della prefazione, nel 1952. Negli Stati Uniti resta protetta fino alla fine del 2044 (è stata pubblicata nel 1949).
+Federigo Enriques è morto nel 1946 e Guido Castelnuovo, autore della prefazione, nel 1952. Nei paesi che proteggono un'opera per 70 anni dopo la morte dell'autore, tra cui l'Italia, l'opera originale è di pubblico dominio. La Spagna protegge per 80 anni gli autori morti prima del 7 dicembre 1987: lì il testo di Enriques è libero dal 1° gennaio 2027 e la prefazione può restare protetta fino alla fine del 2032. Negli Stati Uniti resta protetta fino alla fine del 2044 (è stata pubblicata nel 1949).
 Zanichelli ha autorizzato la pubblicazione gratuita di questa edizione e della sua traduzione inglese su Hexagon. La trascrizione, la traduzione, il commento, le correzioni e la composizione tipografica sono stati prodotti da IA. Non hanno un
 autore umano e, a nostro avviso, non sono protetti dal diritto d'autore; se un nostro diritto esiste comunque, è dedicato al pubblico dominio con CC0 1.0. Dove l'opera originale è ancora protetta, nulla di quanto è qui pubblicato ne autorizza o ne
 concede in licenza la riproduzione, la traduzione o altri usi. Questa edizione è pubblicata a fini educativi e senza scopo di lucro, e non rivendichiamo diritti che non deteniamo. Se detenete diritti su quest'opera e vi opponete alla sua

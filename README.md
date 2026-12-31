@@ -72,7 +72,7 @@ their LaTeX in the [state of the repository before this edition](https://github.
 
 ## Rights
 
-The original work is in the public domain in the European Union: Federigo Enriques died in 1946 and Guido Castelnuovo, author of the preface, in 1952. In the United States it stays protected until the end of 2044 (it was published in 1949).
+Federigo Enriques died in 1946 and Guido Castelnuovo, author of the preface, in 1952. In the countries that protect a work for 70 years after its author's death, Italy among them, the original work is in the public domain. Spain keeps a term of 80 years for authors who died before 7 December 1987: there the text of Enriques is free from 1 January 2027, and the preface may be protected until the end of 2032. In the United States it stays protected until the end of 2044 (it was published in 1949).
 Zanichelli has authorized the free publication of this edition and of its English translation on Hexagon. Our transcription, translation, commentary, corrections and typesetting were produced by AI. They have no human author and, in our
 understanding, are not protected by copyright; where any right of ours exists nonetheless, it is dedicated to the public domain under CC0 1.0. Where the original work is still protected, nothing here licenses or authorizes its reproduction,
 translation or other use. This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
